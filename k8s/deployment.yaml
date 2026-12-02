@@ -1,0 +1,65 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: app
+  namespace: psh-22
+  labels: { app: app }
+spec:
+  replicas: 1
+  selector:
+    matchLabels: { app: app }
+  template:
+    metadata:
+      labels: { app: app }
+    spec:
+      serviceAccountName: s3-access          # 팀 S3 버킷 권한 (IRSA)
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        seccompProfile: { type: RuntimeDefault }
+      containers:
+        - name: app
+          # GitHub Actions 가 push 마다 ECR 이미지 주소로 바꿔 커밋한다 (이 줄 형식을 유지)
+          image: 881490135253.dkr.ecr.ap-northeast-2.amazonaws.com/psh-22:app-5483c94
+          ports:
+            - containerPort: 8080
+          envFrom:
+            - secretRef: { name: rds-credentials }   # DATABASE_URL, DB_HOST ...
+            - configMapRef: { name: s3-config }      # S3_BUCKET, AWS_REGION
+            - secretRef: { name: openai-credentials, optional: true }   # OPENAI_API_KEY (운영진 발급)
+            - secretRef: { name: app-secrets, optional: true }          # JWT_SECRET, SEED_*_PASSWORD (팀이 kubectl 로 만든다)
+          env:
+            # Public audience for the Ditto Consumer Web Google Identity Services button.
+            - { name: GOOGLE_CLIENT_ID, value: "1018520784051-3lbchchlda6lpmnijip3tno5nshnktnr.apps.googleusercontent.com" }
+            # 2026-11-29 에 실제 호출로 비교해 정했다. 평가 88문항에서 gpt-6.2-astra 와 정답 수가 비슷하고 응답이 세 배쯤 빠르다
+            - { name: OPENAI_MODEL, value: "gpt-4.1-2025-04-14" }
+            - { name: OPENAI_EMBEDDING_MODEL, value: "text-embedding-3-small" }   # 1536 차원
+            - { name: EMBEDDING_DIM, value: "1536" }
+            - { name: LLM_MODE, value: "auto" }
+            - { name: LLM_TIMEOUT_SECONDS, value: "30" }
+            - { name: LLM_MAX_CONCURRENCY, value: "8" }
+            - { name: DEMO_LOGIN_ENABLED, value: "true" }
+            - { name: DEMO_PUBLIC_ENABLED, value: "true" }
+            - { name: SIGNUP_ENABLED, value: "true" }
+            - { name: SCHEMA_VERSION, value: "v3" }
+            - { name: SEED_ON_START, value: "true" }
+            - { name: SEED_DEMO_PANEL, value: "true" }   # 시연용 설문 패널(가짜 사용자 40명). 실제 서비스에서는 뺀다 (docs/14 12절)
+            - { name: APP_ENV, value: "prod" }
+          resources:
+            requests: { cpu: 500m, memory: 1Gi }
+            limits: { cpu: "2", memory: 2Gi }
+          startupProbe:
+            httpGet: { path: /healthz, port: 8080 }
+            periodSeconds: 5
+            failureThreshold: 60
+          readinessProbe:
+            httpGet: { path: /readyz, port: 8080 }
+            initialDelaySeconds: 5
+            periodSeconds: 5
+          livenessProbe:
+            httpGet: { path: /healthz, port: 8080 }
+            initialDelaySeconds: 10
+            periodSeconds: 10
+          securityContext:
+            allowPrivilegeEscalation: false
+            capabilities: { drop: ["ALL"] }

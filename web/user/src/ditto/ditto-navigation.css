@@ -1,0 +1,24 @@
+@import "@shared/ditto/tokens.css";
+
+.ditto-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.ditto-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 22px;
+  font-size: 25px;
+  font-weight: 400;
+  color: var(--ditto-ink);
+  text-decoration: none;
+}
+
+.ditto-nav a[aria-current="page"] {
+  background: var(--ditto-blue);
+  font-weight: 700;
+}

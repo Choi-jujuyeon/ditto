@@ -1,0 +1,55 @@
+.ditto-language-bar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 4px 20px;
+  background: #fff;
+  border-bottom: 1px solid #e4e6f0;
+}
+.ditto-language-switch {
+  display: inline-flex;
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid #d9dbe6;
+  border-radius: 20px;
+  font: 600 14px/1.2 system-ui, sans-serif;
+}
+.ditto-language-switch button {
+  appearance: none;
+  margin: 0;
+  min-width: 58px;
+  min-height: 28px;
+  padding: 3px 10px;
+  border: 0;
+  border-radius: 16px;
+  background: transparent;
+  color: #474c60;
+  font: inherit;
+  cursor: pointer;
+}
+.ditto-language-switch button[aria-pressed="true"] { color: #fff; background: #232849; }
+.ditto-language-switch button:focus-visible { outline: 2px solid #1766ab; outline-offset: 2px; }
+
+/* 디자인 화면(1920x1080 을 zoom 으로 줄인 화면)에서는 띠와 글자를 디자인 px 로 키운다. fit() 이 data-ditto-fit 을 단다.
+   띠의 높이는 fit() 이 재서 zoom 계산에 넣는다. 예전 뼈대 화면에서는 위의 크기 그대로다. */
+html[data-ditto-fit] .ditto-language-bar {
+  box-sizing: border-box;
+  height: 44px;
+  padding: 0 28px;
+}
+html[data-ditto-fit] .ditto-language-switch { font-size: 20px; }
+html[data-ditto-fit] .ditto-language-switch button {
+  min-width: 96px;
+  min-height: 36px;
+  padding: 2px 16px;
+}
+
+/* 로그인·회원가입 왼쪽 소개 줄: 한국어는 앞(보통)·뒤(굵게) 두 조각이 한 줄에 놓인다.
+   영어는 조각마다 꺾여 두 단처럼 보이므로, 영어일 때만 두 조각을 한 문장처럼 이어 흐르게 한다 */
+html[lang="en"] [data-intro-line] { display: block !important; padding-left: 32px; }
+html[lang="en"] [data-intro-line] > svg { display: inline-block; vertical-align: -1px; margin-left: -32px; margin-right: 12px; }
+html[lang="en"] [data-intro-line] > div { display: inline; }
+html[lang="en"] [data-intro-line] > div + div { margin-left: 0.3em; }
+
+/* 관리자 트렌드의 피부 타입 표: 영어 성분 이름이 칸을 넘지 않게 칸 안에서 두 줄까지 가운데로 꺾는다 */
+html[lang="en"] [data-col-head] { white-space: normal !important; overflow-wrap: anywhere; line-height: 1.2; }

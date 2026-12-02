@@ -1,0 +1,30 @@
+{"text": "향료 들어간 건 피하고 있어요", "lang": "ko", "expected": [{"key": "avoid_ingredient", "value": "Fragrance"}], "reviewed": false}
+{"text": "가볍게 발리는 선크림이 좋아요", "lang": "ko", "expected": [{"key": "texture", "value": "light"}], "reviewed": false}
+{"text": "I like rich, thick creams at night", "lang": "en", "expected": [{"key": "texture", "value": "rich", "condition": "밤에 쓸 때"}], "reviewed": false}
+{"text": "처음 쓰는 선크림이면 무향이 좋아요", "lang": "ko", "expected": [{"key": "avoid_ingredient", "value": "Fragrance", "condition": "처음 쓰는 제품이면"}], "reviewed": false}
+{"text": "수분크림이 아직 집에 많이 남았어요", "lang": "ko", "expected": [{"key": "owned_category", "value": ["MOISTURIZER"]}], "reviewed": false}
+{"text": "피부가 건성이에요", "lang": "ko", "expected": [{"key": "skin_type", "value": "dry"}], "reviewed": false}
+{"text": "My skin is oily", "lang": "en", "expected": [{"key": "skin_type", "value": "oily"}], "reviewed": false}
+{"text": "알코올이 든 제품은 피해요", "lang": "ko", "expected": [{"key": "avoid_ingredient", "value": "Alcohol"}], "reviewed": false}
+{"text": "I avoid fragrance, but only in products I leave on my face", "lang": "en", "expected": [{"key": "avoid_ingredient", "value": "Fragrance", "condition": "얼굴에 바르고 두는 제품이면"}], "reviewed": false}
+{"text": "파우치 같은 굿즈가 있으면 사고 싶어져요", "lang": "ko", "expected": [{"key": "benefit_pref", "value": "COLLAB_GIFT"}], "reviewed": false}
+{"text": "샘플을 골라 받을 수 있으면 좋겠어요", "lang": "ko", "expected": [{"key": "benefit_pref", "value": "SAMPLE_CHOICE"}], "reviewed": false}
+{"text": "할인보다 1+1이 더 끌려요", "lang": "ko", "expected": [{"key": "benefit_pref", "value": "ONE_PLUS_ONE"}], "reviewed": false}
+{"text": "아침마다 거의 매일 보습제 위에 선크림을 겹쳐 발라요", "lang": "ko", "expected": [{"key": "layering_frequency", "value": "daily"}], "reviewed": false}
+{"text": "I rarely layer skincare before sunscreen", "lang": "en", "expected": [{"key": "layering_frequency", "value": "rarely"}], "reviewed": false}
+{"text": "한 제품에 30달러까지는 쓸 수 있어요", "lang": "ko", "expected": [{"key": "budget_usd", "value": 30}], "reviewed": false}
+{"text": "I don't want to spend more than $25 on one product", "lang": "en", "expected": [{"key": "budget_usd", "value": 25}], "reviewed": false}
+{"text": "Unscented is a must when I'm trying a new brand", "lang": "en", "expected": [{"key": "avoid_ingredient", "value": "Fragrance", "condition": "처음 써 보는 브랜드면"}], "reviewed": false}
+{"text": "여름에는 산뜻한 제형이 좋아요", "lang": "ko", "expected": [{"key": "texture", "value": "light", "condition": "여름에는"}], "reviewed": false}
+{"text": "겨울에는 촉촉한 게 좋아요", "lang": "ko", "expected": [{"key": "texture", "value": "moist", "condition": "겨울에는"}], "reviewed": false}
+{"text": "Light textures only, at least for daytime", "lang": "en", "expected": [{"key": "texture", "value": "light", "condition": "낮에 쓸 때"}], "reviewed": false}
+{"text": "가벼운 마음으로 샘플부터 받아 보고 싶어요", "lang": "ko", "expected": [{"key": "benefit_pref", "value": "SAMPLE_CHOICE"}], "reviewed": false}
+{"text": "I already have a moisturizer I like", "lang": "en", "expected": [{"key": "owned_category", "value": ["MOISTURIZER"]}], "reviewed": false}
+{"text": "Fragrance is fine in body lotion, but not on my face", "lang": "en", "expected": [{"key": "avoid_ingredient", "value": "Fragrance", "condition": "얼굴에 바르는 제품이면"}], "reviewed": false}
+{"text": "건성이라 겨울에는 꾸덕한 제형이 좋아요", "lang": "ko", "expected": [{"key": "skin_type", "value": "dry"}, {"key": "texture", "value": "rich", "condition": "겨울에는"}], "reviewed": false}
+{"text": "처음 사는 브랜드면 샘플부터 받아 보고 싶어요", "lang": "ko", "expected": [{"key": "benefit_pref", "value": "SAMPLE_CHOICE", "condition": "처음 사는 브랜드면"}], "reviewed": false}
+{"text": "If it's for my morning routine, I want something light", "lang": "en", "expected": [{"key": "texture", "value": "light", "condition": "아침에 쓸 때"}], "reviewed": false}
+{"text": "Tester kits make me more likely to try a brand", "lang": "en", "expected": [{"key": "benefit_pref", "value": "SAMPLE_CHOICE"}], "reviewed": false}
+{"text": "알코올은 괜찮은데 향료는 빼 주세요", "lang": "ko", "expected": [{"key": "avoid_ingredient", "value": "Fragrance"}], "reviewed": false}
+{"text": "No heavy creams for me; something light and fresh works best", "lang": "en", "expected": [{"key": "texture", "value": "light"}], "reviewed": false}
+{"text": "I keep a gel cleanser and a toner at home already", "lang": "en", "expected": [{"key": "owned_category", "value": ["CLEANSER", "TONER"]}], "reviewed": false}

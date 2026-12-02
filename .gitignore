@@ -1,0 +1,11 @@
+node_modules
+dist
+app/static
+__pycache__
+.pytest_cache
+eval/results
+.bench/
+.claude/
+app/seed/kaggle_review_text.local.json
+app/seed/kaggle_review_text.local.csv.gz
+app/seed/.kaggle_review_text.local.csv.gz.*

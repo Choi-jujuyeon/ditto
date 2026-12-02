@@ -1,0 +1,18 @@
+{
+  "demo_inputs": [
+    {
+      "id": "demo_sokoglam_welcome_15",
+      "competitor_id": "cmp_sokoglam",
+      "title": "Soko Glam 환영 혜택 변경안 (가상)",
+      "raw_text": "Welcome offer update: new customers now get 15% off their first order with code HELLOSOKO. No minimum order is required, so the discount applies to any order size.",
+      "data_label": "HYPOTHETICAL"
+    },
+    {
+      "id": "demo_positioning_intro",
+      "competitor_id": null,
+      "title": "가상 소개 글 (지어낸 유통사의 포지셔닝 소개, 실제 회사의 문구가 아님. 가상 소개 글로 체크하고 뽑는다)",
+      "raw_text": "This is a made-up retailer introduction written for a demo. We pick Korean skincare for first-time buyers and for people with sensitive skin. Most of our sunscreens and moisturizers are priced under $25. Every product is chosen by our editors before it joins the shop. We want buying your first sunscreen to feel simple.",
+      "data_label": "HYPOTHETICAL"
+    }
+  ]
+}

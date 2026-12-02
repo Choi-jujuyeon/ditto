@@ -1,0 +1,10 @@
+{
+  "retailer": "Pinecove Cosmetics",
+  "fictional": true,
+  "note": "가상의 유통사로 만든 평가용 안내문. 실제 회사의 조건이 아니다. 비교는 숫자 필드만 한다(offerType은 참고용).",
+  "reviewed": false,
+  "expected": [
+    { "offerType": "COUPON", "discountUsd": 12, "minOrderUsd": 60 },
+    { "offerType": "SHIPPING", "freeShippingThresholdUsd": 35 }
+  ]
+}

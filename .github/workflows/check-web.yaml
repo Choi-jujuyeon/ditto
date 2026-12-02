@@ -1,0 +1,40 @@
+name: check-web
+
+on:
+  pull_request:
+    branches: [develop]
+    paths:
+      - "web/**"
+      - ".github/workflows/check-web.yaml"
+  push:
+    branches: ["feat/**", "fix/**"]
+    paths:
+      - "web/**"
+      - ".github/workflows/check-web.yaml"
+  workflow_dispatch:
+
+concurrency:
+  group: check-web-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci
+      - run: npm run test:i18n
+      - run: npm run build      # 타입 검사와 두 앱의 빌드
+      - run: node --test shared/review-browser.test.cjs

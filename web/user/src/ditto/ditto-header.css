@@ -1,0 +1,85 @@
+@import "@shared/ditto/tokens.css";
+
+.ditto-header {
+  border-bottom: 1.5px solid var(--ditto-line);
+  background: var(--ditto-paper);
+  color: var(--ditto-ink);
+  font-family: var(--ditto-font);
+  line-height: normal;
+}
+
+.ditto-header-inner {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1560px;
+  margin: 0 auto;
+  padding: 16px 64px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.ditto-header-start { display: flex; flex-wrap: wrap; align-items: center; gap: 28px; }
+
+.ditto-header-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  font-family: var(--ditto-display);
+  font-size: 30px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.ditto-header-brand path { fill: var(--ditto-yellow); stroke: var(--ditto-ink); }
+
+.ditto-header-account {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 16px 0 6px;
+  border: 0;
+  border-radius: 24px;
+  background: var(--ditto-pink);
+  color: inherit;
+  font: inherit;
+  font-size: 23px;
+  font-weight: 700;
+  text-align: start;
+  cursor: pointer;
+}
+
+.ditto-header-account > [aria-hidden] {
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 88% 62%, rgba(30,155,255,0.42), transparent 38%),
+    radial-gradient(circle at 14% 82%, rgba(255,95,168,0.32), transparent 40%),
+    radial-gradient(circle at 34% 28%, #fff1ea, #f7cdb8 34%, #e3a595 70%, #b9788a);
+  box-shadow: inset -3px -4px 8px rgba(80,40,110,0.3);
+}
+
+.ditto-header :is(a, button):focus-visible {
+  outline: 3px solid var(--ditto-focus);
+  outline-offset: 3px;
+}
+
+.ditto-header [role="dialog"] { max-width: calc(100% - 32px); }
+
+@media (max-width: 900px) {
+  html:not([data-ditto-fit]) .ditto-header-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 4px 12px;
+    padding: 8px 16px;
+  }
+  html:not([data-ditto-fit]) .ditto-header-start { display: contents; }
+  html:not([data-ditto-fit]) .ditto-header-account { font-size: 16px; min-height: 42px; }
+  html:not([data-ditto-fit]) .ditto-nav { grid-column: 1 / -1; grid-row: 2; }
+  html:not([data-ditto-fit]) .ditto-nav a { font-size: 15px; min-height: 40px; padding: 0 8px; }
+}

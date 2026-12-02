@@ -1,0 +1,1100 @@
+{
+  "market": "US",
+  "checked_on": "2026-11-28",
+  "sources": {
+    "boj": "https://beautyofjoseon.com/products/day-dew-sunscreen?country=US&currency=USD&variant=53692453814644",
+    "boj50_price_1": "https://www.sephora.com/product/day-dew-sunscreen-exclusive-50ml-P517678?skuId=2893485",
+    "cx92_brand": "https://www.cosrx.com/products/advanced-snail-92-all-in-one-cream",
+    "cx96_brand": "https://www.cosrx.com/products/advanced-snail-96-mucin-power-essence",
+    "cxgel_brand": "https://www.cosrx.com/products/advanced-snail-mucin-gel-cleanser",
+    "cxtoner_brand": "https://www.cosrx.com/products/full-fit-propolis-synergy-toner",
+    "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=38d8c1c9-86b5-1edd-e063-6394a90aeb47",
+    "laneige_brand": "https://us.laneige.com/products/water-bank-blue-hyaluronic-cream-moisturizer",
+    "oy_cleanser": "https://us.oliveyoung.com/products/UA53687989",
+    "oy_cream": "https://us.oliveyoung.com/products/UA43828608",
+    "oy_essence": "https://us.oliveyoung.com/products/UA68908382",
+    "oy_toner": "https://us.oliveyoung.com/products/UA68748585",
+    "purito": "https://purito.com/product/oat-in-calming-gel-cream/",
+    "s1004duo_label_0": "https://us.oliveyoung.com/products/UA98820552",
+    "s1004duo_label_1": "https://www.skin1004.com/products/double-cleansing-duo-1",
+    "s1004uv_label_2": "https://us.oliveyoung.com/products/UA36240979",
+    "sephora_full": "https://www.sephora.com/product/laneige-water-bank-blue-hyaluronic-cream-moisturizer-P482693?skuId=2735843",
+    "sephora_mini": "https://www.sephora.com/product/mini-water-bank-blue-hyaluronic-cream-moisturizer-for-moisture-barrier-repair-P510013",
+    "skin1004": "https://www.skin1004.com/products/hyalu-cica-water-fit-sun-serum-uv",
+    "ulta_purito": "https://www.ulta.com/p/oat-in-calming-gel-cream-mkt77006709?sku=77010478"
+  },
+  "products": [
+    {
+      "id": "wb50",
+      "name": "LANEIGE Water Bank Blue Hyaluronic Cream · standard",
+      "category": "MOISTURIZER",
+      "amount": {
+        "value": 50,
+        "unit": "mL"
+      },
+      "identifiers": {
+        "sephora_product": "P482693",
+        "sephora_item": "2735843",
+        "kaggle_2023_product": "P482693"
+      },
+      "version_note": "같은 상품 ID라도 2023년 후기와 현재 성분표의 배합 동일성은 미확인.",
+      "formula": {
+        "label_status": "확인",
+        "comparison_status": "해당 옵션 표기 확인",
+        "lot_formula_status": "미확인",
+        "observed_on": "2026-11-28",
+        "note": "미국 판매 옵션 공식 페이지에 표시된 목록. 실제 개별 포장·배치는 미확인.",
+        "labels": [
+          {
+            "source_ids": [
+              "sephora_full",
+              "laneige_brand"
+            ],
+            "items": [
+              "Water/Aqua/Eau",
+              "Glycerin",
+              "Butylene Glycol",
+              "Squalane",
+              "Dicaprylyl Ether",
+              "Polyglyceryl-3 Methylglucose Distearate",
+              "Methyl Trimethicone",
+              "Glyceryl Stearate",
+              "Pentaerythrityl Tetraethylhexanoate",
+              "1,2-Hexanediol",
+              "Stearyl Dimethicone",
+              "Bis-Hydroxyethoxypropyl Dimethicone",
+              "Cetyl Alcohol",
+              "Lactobacillus Ferment Lysate",
+              "Caprylic/Capric/Myristic/Stearic Triglyceride",
+              "Palmitic Acid",
+              "Stearic Acid",
+              "Panthenol",
+              "Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer",
+              "Propanediol",
+              "Acrylates/C10-30 Alkyl Acrylate Crosspolymer",
+              "Xanthan Gum",
+              "Glyceryl Caprylate",
+              "Dextrin",
+              "Tromethamine",
+              "Ethylhexylglycerin",
+              "Disodium EDTA",
+              "Sorbitan Isostearate",
+              "Allantoin",
+              "Hydrolyzed Hyaluronic Acid",
+              "Ceramide NP",
+              "Fragrance/Parfum",
+              "Beta-Glucan",
+              "Cholesterol",
+              "Mannitol",
+              "Tocopherol",
+              "Acetyl Tetrapeptide-11",
+              "Undaria Pinnatifida Extract"
+            ]
+          }
+        ]
+      },
+      "verified_ingredient_mentions": [
+        "Squalane",
+        "Panthenol",
+        "Fragrance/Parfum"
+      ],
+      "prices": [
+        {
+          "product_id": "wb50",
+          "channel": "Sephora US",
+          "currency": "USD",
+          "observed_on": "2026-11-28",
+          "displayed_one_time_price": 30.4,
+          "displayed_regular_price": 38,
+          "displayed_sale_price": 30.4,
+          "displayed_subscription_price": 28.88,
+          "field_status": {
+            "displayed_one_time_price": "확인",
+            "displayed_regular_price": "확인",
+            "displayed_sale_price": "확인",
+            "displayed_subscription_price": "확인"
+          },
+          "availability_note": "Add to Basket/Get It Shipped 표시. 배송지별 실재고 미확인",
+          "source_ids": [
+            "sephora_full"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wb20",
+      "name": "LANEIGE Water Bank Blue Hyaluronic Cream · mini",
+      "category": "MOISTURIZER",
+      "amount": {
+        "value": 20,
+        "unit": "mL"
+      },
+      "identifiers": {
+        "sephora_product": "P510013",
+        "sephora_item": "2743136"
+      },
+      "formula": {
+        "label_status": "확인",
+        "comparison_status": "해당 옵션 표기 확인",
+        "lot_formula_status": "미확인",
+        "observed_on": "2026-11-28",
+        "note": "미국 판매 옵션 공식 페이지에 표시된 목록. 실제 개별 포장·배치는 미확인.",
+        "labels": [
+          {
+            "source_ids": [
+              "sephora_mini",
+              "laneige_brand"
+            ],
+            "items": [
+              "Water/Aqua/Eau",
+              "Glycerin",
+              "Butylene Glycol",
+              "Squalane",
+              "Dicaprylyl Ether",
+              "Polyglyceryl-3 Methylglucose Distearate",
+              "Methyl Trimethicone",
+              "Glyceryl Stearate",
+              "Pentaerythrityl Tetraethylhexanoate",
+              "1,2-Hexanediol",
+              "Stearyl Dimethicone",
+              "Bis-Hydroxyethoxypropyl Dimethicone",
+              "Cetyl Alcohol",
+              "Lactobacillus Ferment Lysate",
+              "Caprylic/Capric/Myristic/Stearic Triglyceride",
+              "Palmitic Acid",
+              "Stearic Acid",
+              "Panthenol",
+              "Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer",
+              "Propanediol",
+              "Acrylates/C10-30 Alkyl Acrylate Crosspolymer",
+              "Xanthan Gum",
+              "Glyceryl Caprylate",
+              "Dextrin",
+              "Tromethamine",
+              "Ethylhexylglycerin",
+              "Disodium EDTA",
+              "Sorbitan Isostearate",
+              "Allantoin",
+              "Hydrolyzed Hyaluronic Acid",
+              "Ceramide NP",
+              "Fragrance/Parfum",
+              "Beta-Glucan",
+              "Cholesterol",
+              "Mannitol",
+              "Tocopherol",
+              "Acetyl Tetrapeptide-11",
+              "Undaria Pinnatifida Extract"
+            ]
+          }
+        ]
+      },
+      "verified_ingredient_mentions": [
+        "Squalane",
+        "Panthenol",
+        "Fragrance/Parfum"
+      ],
+      "prices": [
+        {
+          "product_id": "wb20",
+          "channel": "Sephora US",
+          "currency": "USD",
+          "observed_on": "2026-11-28",
+          "displayed_one_time_price": 17.6,
+          "displayed_regular_price": 22,
+          "displayed_sale_price": 17.6,
+          "displayed_subscription_price": 16.72,
+          "field_status": {
+            "displayed_one_time_price": "확인",
+            "displayed_regular_price": "확인",
+            "displayed_sale_price": "확인",
+            "displayed_subscription_price": "확인"
+          },
+          "availability_note": "Add to Basket/Get It Shipped 표시. 배송지별 실재고 미확인",
+          "source_ids": [
+            "sephora_mini"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cx96",
+      "name": "COSRX Advanced Snail 96 Mucin Power Essence",
+      "category": "SERUM",
+      "amount": {
+        "value": 100,
+        "unit": "mL"
+      },
+      "identifiers": {
+        "oliveyoung_us": "UA68908382",
+        "amazon_us_asin": "B00PBX3L7K"
+      },
+      "formula": {
+        "label_status": "확인",
+        "comparison_status": "표기 순서 차이",
+        "lot_formula_status": "미확인",
+        "observed_on": "2026-11-28",
+        "note": "미국 판매처와 제조사는 같은 13개 성분을 기재했으나 표기 순서가 다르다. 아래는 OY 미국몰 100mL 표기 순서.",
+        "labels": [
+          {
+            "scope": "미국 판매처의 해당 용량",
+            "source_ids": [
+              "oy_essence"
+            ],
+            "items": [
+              "Snail Secretion Filtrate",
+              "Betaine",
+              "Butylene Glycol",
+              "1,2-Hexanediol",
+              "Ethyl Hexanediol",
+              "Phenoxyethanol",
+              "Sodium Polyacrylate",
+              "Carbomer",
+              "Allantoin",
+              "Sodium Hyaluronate",
+              "Panthenol",
+              "Arginine",
+              "Water"
+            ]
+          },
+          {
+            "scope": "제조사 상품 페이지의 공통 목록. 물리적 포장·배치 증명은 아님.",
+            "source_ids": [
+              "cx96_brand"
+            ],
+            "items": [
+              "Snail Secretion Filtrate",
+              "Betaine",
+              "Butylene Glycol",
+              "1,2-Hexanediol",
+              "Sodium Polyacrylate",
+              "Phenoxyethanol",
+              "Sodium Hyaluronate",
+              "Allantoin",
+              "Ethyl Hexanediol",
+              "Carbomer",
+              "Panthenol",
+              "Arginine",
+              "Aqua/Water"
+            ]
+          }
+        ]
+      },
+      "verified_ingredient_mentions": [
+        "Betaine",
+        "Panthenol",
+        "1,2-Hexanediol"
+      ],
+      "prices": [
+        {
+          "product_id": "cx96",
+          "channel": "Olive Young US",
+          "currency": "USD",
+          "observed_on": "2026-11-28",
+          "displayed_one_time_price": 15.99,
+          "displayed_regular_price": 20.9,
+          "displayed_sale_price": 15.99,
+          "displayed_subscription_price": null,
+          "field_status": {
+            "displayed_one_time_price": "확인",
+            "displayed_regular_price": "확인",
+            "displayed_sale_price": "확인",
+            "displayed_subscription_price": "미확인"
+          },
+          "availability_note": "미국 판매 페이지 Add to Bag 표기. 재고 및 결제 미검증.",
+          "source_ids": [
+            "oy_essence"
+          ],
+          "source_snapshot_note": "조회일자 공식 페이지 사본"
+        }
+      ]
+    },
+    {
+      "id": "cx92",
+      "name": "COSRX Advanced Snail 92 All In One Cream",
+      "category": "MOISTURIZER",
+      "amount": {
+        "value": 100,
+        "unit": "g"
+      },
+      "identifiers": {
+        "oliveyoung_us": "UA43828608",
+        "amazon_us_asin": "B01LEJ5MSK"
+      },
+      "formula": {
+        "label_status": "확인",
+        "comparison_status": "출처 상충·실제 배합 미확인",
+        "lot_formula_status": "미확인",
+        "observed_on": "2026-11-28",
+        "note": "제조사 다용량 공통 목록에는 미국 OY 100g 목록에 없는 Myristic Acid가 한 가지 더 있다. 이를 근거로 실제 판매 배치의 함유 또는 미함유를 확정할 수 없다.",
+        "labels": [
+          {
+            "scope": "미국 판매처의 해당 용량",
+            "source_ids": [
+              "oy_cream"
+            ],
+            "items": [
+              "Snail Secretion Filtrate",
+              "Betaine",
+              "Caprylic/Capric Triglyceride",
+              "Butylene Glycol",
+              "Cetearyl Olivate",
+              "Sorbitan Olivate",
+              "Cetearyl Alcohol",
+              "Carbomer",
+              "Ethyl Hexanediol",
+              "Phenoxyethanol",
+              "Arginine",
+              "Dimethicone",
+              "Sodium Polyacrylate",
+              "Sodium Hyaluronate",
+              "Allantoin",
+              "Palmitic Acid",
+              "Panthenol",
+              "Xanthan Gum",
+              "Stearic Acid",
+              "Adenosine",
+              "Aqua/Water"
+            ]
+          },
+          {
+            "scope": "제조사 상품 페이지의 공통 목록. 물리적 포장·배치 증명은 아님.",
+            "source_ids": [
+              "cx92_brand"
+            ],
+            "items": [
+              "Snail Secretion Filtrate",
+              "Betaine",
+              "Caprylic/Capric Triglyceride",
+              "Butylene Glycol",
+              "Cetearyl Olivate",
+              "Sorbitan Olivate",
+              "Cetearyl Alcohol",
+              "Carbomer",
+              "Ethyl Hexanediol",
+              "Phenoxyethanol",
+              "Arginine",
+              "Dimethicone",
+              "Sodium Polyacrylate",
+              "Sodium Hyaluronate",
+              "Allantoin",
+              "Palmitic Acid",
+              "Panthenol",
+              "Xanthan Gum",
+              "Stearic acid",
+              "Adenosine",
+              "Water",
+              "Myristic Acid"
+            ]
+          }
+        ]
+      },
+      "verified_ingredient_mentions": [
+        "Betaine",
+        "Panthenol",
+        "Dimethicone"
+      ],
+      "prices": [
+        {
+          "product_id": "cx92",
+          "channel": "Olive Young US",
+          "currency": "USD",
+          "observed_on": "2026-11-28",
+          "displayed_one_time_price": 13.99,
+          "displayed_regular_price": 21.9,
+          "displayed_sale_price": 13.99,
+          "displayed_subscription_price": null,
+          "field_status": {
+            "displayed_one_time_price": "확인",
+            "displayed_regular_price": "확인",
+            "displayed_sale_price": "확인",
+            "displayed_subscription_price": "미확인"
+          },
+          "availability_note": "미국 판매 페이지 Add to Bag 표기. 재고 및 결제 미검증.",
+          "source_ids": [
+            "oy_cream"
+          ],
+          "source_snapshot_note": "조회일자 공식 페이지 사본"
+        }
+      ]
+    },
+    {
+      "id": "oat100",
+      "name": "PURITO Oat In Calming Gel Cream",
+      "category": "MOISTURIZER",
+      "amount": {
+        "value": 100,
+        "unit": "mL"
+      },
+      "identifiers": {
+        "ulta_us": "77010478"
+      },
+      "formula": {
+        "label_status": "확인",
+        "comparison_status": "해당 옵션 표기 확인",
+        "lot_formula_status": "미확인",
+        "observed_on": "2026-11-28",
+        "note": "미국 판매 옵션 공식 페이지에 표시된 목록. 실제 개별 포장·배치는 미확인.",
+        "labels": [
+          {
+            "source_ids": [
+              "ulta_purito",
+              "purito"
+            ],
+            "items": [
+              "Avena Sativa (Oat) Seed Water",
+              "Butylene Glycol",
+              "Glycerin",
+              "2,3-Butanediol",
+              "1,2-Hexanediol",
+              "Water",
+              "Ammonium Acryloyldimethyltaurate/VP Copolymer",
+              "Squalane",
+              "Hydroxyacetophenone",
+              "Carbomer",
+              "Dipotassium Glycyrrhizate",
+              "Panthenol",
+              "Tromethamine",
+              "Ethylhexylglycerin",
+              "Inulin Lauryl Carbamate",
+              "Sodium Surfactin",
+              "Beta-Glucan"
+            ]
+          }
+        ]
+      },
+      "verified_ingredient_mentions": [
+        "Panthenol",
+        "Squalane"
+      ],
+      "prices": [
+        {
+          "product_id": "oat100",
+          "channel": "Ulta Beauty US",
+          "currency": "USD",
+          "observed_on": "2026-11-28",
+          "displayed_one_time_price": 21,
+          "displayed_regular_price": null,
+          "displayed_sale_price": null,
+          "displayed_subscription_price": null,
+          "field_status": {
+            "displayed_one_time_price": "확인",
+            "displayed_regular_price": "미확인",
+            "displayed_sale_price": "미확인",
+            "displayed_subscription_price": "미확인"
+          },
+          "availability_note": "In stock and ready to ship 표시. 별도 정가·할인가 구분 및 구독가 미확인.",
+          "source_ids": [
+            "ulta_purito"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s1004uv",
+      "name": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum UV · US",
+      "category": "SUNSCREEN",
+      "amount": {
+        "value": 50,
+        "unit": "mL"
+      },
+      "identifiers": {
+        "ndc_product": "85796-2805",
+        "spl_set_id": "38d8c1c9-86b5-1edd-e063-6394a90aeb47",
+        "oliveyoung_us": "UA36240979"
+      },
+      "formula": {
+        "label_status": "확인",
+        "comparison_status": "해당 옵션 표기 확인",
+        "lot_formula_status": "미확인",
+        "observed_on": "2026-11-28",
+        "note": "미국판 단품 50mL. 브랜드와 미국 올리브영 전성분 및 DailyMed Drug Facts 본문 대조. 구조화 비활성 표의 순서 대신 Drug Facts 본문 순서 사용.",
+        "labels": [
+          {
+            "scope": "SKIN1004 Madagascar Centella Hyalu-Cica Water-Fit Sun Serum UV · US SPF50 · single 50mL",
+            "source_ids": [
+              "skin1004",
+              "dailymed",
+              "s1004uv_label_2"
+            ],
+            "active": [
+              {
+                "name": "Avobenzone",
+                "value": 2.7,
+                "unit": "g/100mL"
+              },
+              {
+                "name": "Homosalate",
+                "value": 13.6,
+                "unit": "g/100mL"
+              },
+              {
+                "name": "Octisalate",
+                "value": 4.5,
+                "unit": "g/100mL"
+              },
+              {
+                "name": "Octocrylene",
+                "value": 9,
+                "unit": "g/100mL"
+              }
+            ],
+            "inactive": [
+              "Water",
+              "Butyloctyl Salicylate",
+              "Propanediol",
+              "Polymethylsilsesquioxane",
+              "C20-22 Alkyl Phosphate",
+              "C20-22 Alcohols",
+              "Panthenol",
+              "1,2-Hexanediol",
+              "Caprylyl Methicone",
+              "Pentylene Glycol",
+              "Dimethicone/Vinyl Dimethicone Crosspolymer",
+              "Cetyl Alcohol",
+              "Vp/Eicosene Copolymer",
+              "Glyceryl Stearate",
+              "Tromethamine",
+              "Polyacrylate Crosspolymer-6",
+              "Ammonium Acryloyldimethyltaurate/Vp Copolymer",
+              "Silica",
+              "Butylene Glycol",
+              "Centella Asiatica Extract",
+              "Ethylhexylglycerin",
+              "Hydrolyzed Sodium Hyaluronate",
+              "Sodium Hyaluronate",
+              "Tocopherol",
+              "Glycerin",
+              "Portulaca Oleracea Extract",
+              "Camellia Sinensis Leaf Extract",
+              "Hyaluronic Acid",
+              "Oryza Sativa (Rice) Extract",
+              "Avena Sativa (Oat) Meal Extract",
+              "Glycine Max (Soybean) Seed Extract"
+            ]
+          }
+        ]
+      },
+      "prices": [
+        {
+          "product_id": "s1004uv",
+          "channel": "SKIN1004 brand store",
+          "currency": "USD",
+          "observed_on": "2026-11-28",
+          "displayed_one_time_price": 17.1,
+          "displayed_regular_price": 19,
+          "displayed_sale_price": 17.1,
+          "displayed_subscription_price": null,
+          "field_status": {
+            "displayed_one_time_price": "확인",
+            "displayed_regular_price": "확인",
+            "displayed_sale_price": "확인",
+            "displayed_subscription_price": "미확인"
+          },
+          "availability_note": "미확인",
+          "source_ids": [
+            "skin1004"
+          ]
+        },
+        {
+          "product_id": "s1004uv",
+          "channel": "Olive Young US",
+          "currency": "USD",
+          "observed_on": "2026-11-28",
+          "displayed_one_time_price": 15.49,
+          "displayed_regular_price": 26,
+          "displayed_sale_price": 15.49,
+          "displayed_subscription_price": null,
+          "field_status": {
+            "displayed_one_time_price": "확인",
+            "displayed_regular_price": "확인",
+            "displayed_sale_price": "확인",
+            "displayed_subscription_price": "미확인"
+          },
+          "availability_note": "구매 버튼 표시, 실재고 미확인",
+          "source_ids": [
+            "s1004uv_label_2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boj50",
+      "name": "Beauty of Joseon Day Dew Sunscreen · US",
+      "category": "SUNSCREEN",
+      "amount": {
+        "value": 50,
+        "unit": "mL"
+      },
+      "identifiers": {
+        "brand_variant": "53692453814644",
+        "sephora_product": "P517678",
+        "sephora_item": "2893485"
+      },
+      "formula": {
+        "label_status": "확인",
+        "comparison_status": "해당 옵션 표기 확인",
+        "lot_formula_status": "미확인",
+        "observed_on": "2026-11-28",
+        "note": "공식 US 옵션 50 mL 1-Pack의 Full Ingredient List",
+        "labels": [
+          {
+            "scope": "Beauty of Joseon Day Dew Sunscreen · US SPF50 · 50mL, 1-Pack",
+            "source_ids": [
+              "boj"
+            ],
+            "active": [
+              {
+                "name": "Avobenzone",
+                "value": 3,
+                "unit": "% (brand label)"
+              },
+              {
+                "name": "Homosalate",
+                "value": 7,
+                "unit": "% (brand label)"
+              },
+              {
+                "name": "Octisalate",
+                "value": 5,
+                "unit": "% (brand label)"
+              },
+              {
+                "name": "Octocrylene",
+                "value": 5,
+                "unit": "% (brand label)"
+              }
+            ],
+            "inactive": [
+              "WATER (AQUA)",
+              "BUTYLOCTYL SALICYLATE",
+              "GLYCERIN",
+              "DIMETHICONE",
+              "POLY C10-30 ALKYL ACRYLATE",
+              "VP/EICOSENE COPOLYMER",
+              "CETEARYL ALCOHOL",
+              "NIACINAMIDE",
+              "SODIUM STEAROYL GLUTAMATE",
+              "AMMONIUM POLYACRYLOYLDIMETHYL TAURATE",
+              "HYDROXYACETOPHENONE",
+              "PHENOXYETHANOL",
+              "TOCOPHERYL ACETATE",
+              "PANTHENOL",
+              "PENTAERYTHRITYL TETRA-DI-T-BUTYL HYDROXYHYDROCINNAMATE",
+              "XANTHAN GUM",
+              "PROPANEDIOL",
+              "ORYZA SATIVA (RICE) EXTRACT",
+              "1,2-HEXANEDIOL",
+              "SODIUM HYALURONATE"
+            ]
+          }
+        ]
+      },
+      "prices": [
+        {
+          "product_id": "boj50",
+          "channel": "Beauty of Joseon US brand store",
+          "currency": "USD",
+          "observed_on": "2026-11-28",
+          "displayed_one_time_price": 12.6,
+          "displayed_regular_price": 18,
+          "displayed_sale_price": 12.6,
+          "displayed_subscription_price": null,
+          "field_status": {
+            "displayed_one_time_price": "확인",
+            "displayed_regular_price": "확인",
+            "displayed_sale_price": "확인",
+            "displayed_subscription_price": "미확인"
+          },
+          "availability_note": "미확인",
+          "source_ids": [
+            "boj"
+          ]
+        },
+        {
+          "product_id": "boj50",
+          "channel": "Sephora US",
+          "currency": "USD",
+          "observed_on": "2026-11-28",
+          "displayed_one_time_price": 18,
+          "displayed_regular_price": 18,
+          "displayed_sale_price": null,
+          "displayed_subscription_price": 17.1,
+          "field_status": {
+            "displayed_one_time_price": "확인",
+            "displayed_regular_price": "확인",
+            "displayed_sale_price": "미확인",
+            "displayed_subscription_price": "확인"
+          },
+          "availability_note": "미확인",
+          "source_ids": [
+            "boj50_price_1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cxgel",
+      "name": "COSRX Advanced Snail Mucin Gel Cleanser",
+      "category": "CLEANSER",
+      "amount": {
+        "value": 150,
+        "unit": "mL"
+      },
+      "identifiers": {
+        "oliveyoung_us": "UA53687989"
+      },
+      "formula": {
+        "label_status": "확인",
+        "comparison_status": "해당 옵션 표기 확인",
+        "lot_formula_status": "미확인",
+        "observed_on": "2026-11-28",
+        "note": "미국 판매처 전사에서 구두점이 나뉜 1, 2-Hexanediol, Acrylates/C10-, 30 Alkyl Acrylate Crosspolymer를 제조사 목록과 대조 후 각 1개 성분으로 정규화. 물·향료 표기 별칭 유지.",
+        "labels": [
+          {
+            "scope": "미국 판매처의 해당 용량",
+            "source_ids": [
+              "oy_cleanser"
+            ],
+            "items": [
+              "Aqua/Water",
+              "Acrylates Copolymer",
+              "Butylene Glycol",
+              "Glycerin",
+              "Disodium Laureth Sulfosuccinate",
+              "Sodium Cocoyl Isethionate",
+              "1,2-Hexanediol",
+              "Coco-Glucoside",
+              "Lauryl Betaine",
+              "Snail Secretion Filtrate",
+              "Arginine",
+              "Tromethamine",
+              "Potassium Cocoyl Glycinate",
+              "Parfum/Fragrance",
+              "Carbomer",
+              "Sodium Chloride",
+              "Ethylhexylglycerin",
+              "Acrylates/C10-30 Alkyl Acrylate Crosspolymer",
+              "Sodium Polyacrylate",
+              "Disodium EDTA"
+            ]
+          },
+          {
+            "scope": "제조사 상품 페이지의 공통 목록. 물리적 포장·배치 증명은 아님.",
+            "source_ids": [
+              "cxgel_brand"
+            ],
+            "items": [
+              "Water",
+              "Acrylates Copolymer",
+              "Butylene Glycol",
+              "Glycerin",
+              "Disodium Laureth Sulfosuccinate",
+              "Sodium Cocoyl Isethionate",
+              "1,2-Hexanediol",
+              "Coco-Glucoside",
+              "Lauryl Betaine",
+              "Snail Secretion Filtrate",
+              "Arginine",
+              "Tromethamine",
+              "Potassium Cocoyl Glycinate",
+              "Fragrance",
+              "Carbomer",
+              "Sodium Chloride",
+              "Ethylhexylglycerin",
+              "Acrylates/C10-30 Alkyl Acrylate Crosspolymer",
+              "Sodium Polyacrylate",
+              "Disodium EDTA"
+            ]
+          }
+        ]
+      },
+      "verified_ingredient_mentions": [
+        "Glycerin",
+        "Betaine",
+        "Parfum/Fragrance"
+      ],
+      "prices": [
+        {
+          "product_id": "cxgel",
+          "channel": "Olive Young US",
+          "currency": "USD",
+          "observed_on": "2026-11-28",
+          "displayed_one_time_price": 18,
+          "displayed_regular_price": null,
+          "displayed_sale_price": null,
+          "displayed_subscription_price": null,
+          "field_status": {
+            "displayed_one_time_price": "확인",
+            "displayed_regular_price": "미확인",
+            "displayed_sale_price": "미확인",
+            "displayed_subscription_price": "미확인"
+          },
+          "availability_note": "미국 판매 페이지 Add to Bag 표기. 재고 및 결제 미검증.",
+          "source_ids": [
+            "oy_cleanser"
+          ],
+          "source_snapshot_note": "열람한 공식 페이지 사본이 약 2주 전 수집됨"
+        }
+      ]
+    },
+    {
+      "id": "cxtoner",
+      "name": "COSRX Full Fit Propolis Synergy Toner",
+      "category": "TONER",
+      "amount": {
+        "value": 280,
+        "unit": "mL"
+      },
+      "identifiers": {
+        "oliveyoung_us": "UA68748585"
+      },
+      "formula": {
+        "label_status": "확인",
+        "comparison_status": "출처 상충·실제 배합 미확인",
+        "lot_formula_status": "미확인",
+        "observed_on": "2026-11-28",
+        "note": "미국 OY 280mL 게시 전성분은 Water부터 시작하며 제조사 150/280mL 공용 페이지의 14개 공통 전성분은 Propolis Extract부터 시작. 물·소르비탄아이소스테아레이트·폴리솔베이트60·토코페롤도 OY에만 있다. 변경 사유와 실제 판매 배치 확인 불가. 두 목록 별도 보존.",
+        "labels": [
+          {
+            "scope": "미국 판매처의 해당 용량",
+            "source_ids": [
+              "oy_toner"
+            ],
+            "items": [
+              "Water",
+              "Butylene Glycol",
+              "1,2-Hexanediol",
+              "Glycerin",
+              "Betaine",
+              "Propolis Extract",
+              "Polyglyceryl-10 Laurate",
+              "Panthenol",
+              "Polyglyceryl-10 Myristate",
+              "Honey Extract",
+              "Ethylhexylglycerin",
+              "Sodium Hyaluronate",
+              "Caprylic/Capric Triglyceride",
+              "Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer",
+              "Cassia Obtusifolia Seed Extract",
+              "Sorbitan Isostearate",
+              "Polysorbate 60",
+              "Tocopherol"
+            ]
+          },
+          {
+            "scope": "제조사 상품 페이지의 공통 목록. 물리적 포장·배치 증명은 아님.",
+            "source_ids": [
+              "cxtoner_brand"
+            ],
+            "items": [
+              "Propolis Extract",
+              "Honey Extract",
+              "Butylene Glycol",
+              "1,2-Hexanediol",
+              "Glycerin",
+              "Betaine",
+              "Cassia Obtusifolia Seed Extract",
+              "Panthenol",
+              "Polyglyceryl-10 Laurate",
+              "Polyglyceryl-10 Myristate",
+              "Ethylhexylglycerin",
+              "Sodium Hyaluronate",
+              "Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer",
+              "Caprylic/Capric Triglyceride"
+            ]
+          }
+        ]
+      },
+      "verified_ingredient_mentions": [
+        "Propolis Extract",
+        "Panthenol",
+        "Honey Extract"
+      ],
+      "prices": [
+        {
+          "product_id": "cxtoner",
+          "channel": "Olive Young US",
+          "currency": "USD",
+          "observed_on": "2026-11-28",
+          "displayed_one_time_price": 29,
+          "displayed_regular_price": null,
+          "displayed_sale_price": null,
+          "displayed_subscription_price": null,
+          "field_status": {
+            "displayed_one_time_price": "확인",
+            "displayed_regular_price": "미확인",
+            "displayed_sale_price": "미확인",
+            "displayed_subscription_price": "미확인"
+          },
+          "availability_note": "미국 판매 페이지 Add to Bag 표기. 재고 및 결제 미검증.",
+          "source_ids": [
+            "oy_toner"
+          ],
+          "source_snapshot_note": "열람한 공식 페이지 사본이 약 6일 전 수집됨"
+        }
+      ]
+    },
+    {
+      "id": "s1004duo",
+      "name": "SKIN1004 Madagascar Centella Double Cleansing Duo Set",
+      "category": "SET",
+      "identifiers": {
+        "oliveyoung_us": "UA98820552"
+      },
+      "formula": {
+        "label_status": "확인",
+        "comparison_status": "출처 상충·실제 배합 미확인",
+        "lot_formula_status": "미확인",
+        "observed_on": "2026-11-28",
+        "note": "미국 올리브영의 해당 세트 SKU에 표시된 구성품별 전성분. 브랜드 공식 동명 세트 페이지에도 별도 표기가 있으며 구입품의 패키지·배합 버전 일치는 미확인.",
+        "components": [
+          {
+            "name": "Centella Light Cleansing Oil",
+            "amount": {
+              "value": 200,
+              "unit": "mL"
+            },
+            "note": "브랜드 리스트에 Caprylic/Capric Triglyceride, Limonene, Linalool가 추가되어 있고 순서도 다름. 미국 유통사 표기에서 Olive 과실의 철자가 Fuit로 기재됨. 성분이 없다고 단정하지 않음.",
+            "labels": [
+              {
+                "scope": "미국 올리브영 세트 SKU의 구성품",
+                "source_ids": [
+                  "s1004duo_label_0"
+                ],
+                "items": [
+                  "Ethylhexyl Stearate",
+                  "Cetyl Ethylhexanoate",
+                  "Sorbeth-30 Tetraoleate",
+                  "Centella Asiatica Extract",
+                  "Helianthus Annuus (Sunflower) Seed Oil",
+                  "Citrus Aurantium Bergamia (Bergamot) Fruit Oil",
+                  "Olea Europaea (Olive) Fuit Oil",
+                  "Simmondsia Chinensis (Jojoba) Seed Oil",
+                  "Ethylhexylglycerin",
+                  "Pelargonium Graveolens Flower Oil",
+                  "Rosa Damascena Flower Oil"
+                ]
+              },
+              {
+                "scope": "브랜드 세트 페이지의 구성품",
+                "source_ids": [
+                  "s1004duo_label_1"
+                ],
+                "items": [
+                  "Ethylhexyl Stearate",
+                  "Cetyl Ethylhexanoate",
+                  "Sorbeth-30 Tetraoleate",
+                  "Caprylic/Capric Triglyceride",
+                  "Citrus Aurantium Bergamia (Bergamot) Fruit Oil",
+                  "Centella Asiatica Extract",
+                  "Simmondsia Chinensis (Jojoba) Seed Oil",
+                  "Olea Europaea (Olive) Fruit Oil",
+                  "Helianthus Annuus (Sunflower) Seed Oil",
+                  "Ethylhexylglycerin",
+                  "Pelargonium Graveolens Flower Oil",
+                  "Rosa Damascena Flower Oil",
+                  "Limonene",
+                  "Linalool"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Centella Ampoule Foam",
+            "amount": {
+              "value": 125,
+              "unit": "mL"
+            },
+            "note": "두 표기 순서가 다르고 미 올리브영 원문의 Poteassium, Eclipta Extact 등 오탈자를 확인. 라벨 원문 내용과 순서 보존(1, 2-Hexanediol의 공백만 정규화).",
+            "labels": [
+              {
+                "scope": "미국 올리브영 세트 SKU의 구성품",
+                "source_ids": [
+                  "s1004duo_label_0"
+                ],
+                "items": [
+                  "Centella Asiatica Extract",
+                  "Sodium Cocoyl Isethionate",
+                  "Glycerine",
+                  "Purified Water",
+                  "Sodium Methyl Cocoyl Taurate",
+                  "Coco-Betaine",
+                  "Poteassium Cocoyl Glycinate",
+                  "1,2-Hexanediol",
+                  "Sodium Chloride",
+                  "Potassium Cocoate",
+                  "Potassium Benzoate",
+                  "Polyquaternium-67",
+                  "Citric Acid",
+                  "Dextrin",
+                  "Sodium Bicarbonate",
+                  "Cacao Extract",
+                  "Disodium EDTA",
+                  "Sodium Acetate",
+                  "Butylene Glycol",
+                  "Coptis Chinensis Root Extract",
+                  "Sodium Hyaluronate",
+                  "Eclipta Extact",
+                  "Coccinia Indica Fruit Extract"
+                ]
+              },
+              {
+                "scope": "브랜드 세트 페이지의 구성품",
+                "source_ids": [
+                  "s1004duo_label_1"
+                ],
+                "items": [
+                  "Water",
+                  "Sodium Cocoyl Isethionate",
+                  "Glycerin",
+                  "Sodium Methyl Cocoyl Taurate",
+                  "Coco-Betaine",
+                  "Centella Asiatica Extract",
+                  "Potassium Cocoyl Glycinate",
+                  "1,2-Hexanediol",
+                  "Potassium Cocoate",
+                  "Potassium Benzoate",
+                  "Polyquaternium-67",
+                  "Citric Acid",
+                  "Sodium Chloride",
+                  "Butylene Glycol",
+                  "Dextrin",
+                  "Theobroma Cacao (Cocoa) Extract",
+                  "Disodium EDTA",
+                  "Sodium Acetate",
+                  "Sodium Bicarbonate",
+                  "Coptis Chinensis Root Extract",
+                  "Sodium Hyaluronate",
+                  "Coccinia Indica Fruit Extract",
+                  "Eclipta Prostrata Extract"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "prices": [
+        {
+          "product_id": "s1004duo",
+          "channel": "Olive Young US",
+          "currency": "USD",
+          "observed_on": "2026-11-28",
+          "displayed_one_time_price": 19.49,
+          "displayed_regular_price": 32,
+          "displayed_sale_price": 19.49,
+          "displayed_subscription_price": null,
+          "field_status": {
+            "displayed_one_time_price": "확인",
+            "displayed_regular_price": "확인",
+            "displayed_sale_price": "확인",
+            "displayed_subscription_price": "미확인"
+          },
+          "availability_note": "구매 버튼 표시, 실재고 미확인",
+          "source_ids": [
+            "s1004duo_label_0"
+          ]
+        }
+      ]
+    }
+  ]
+}

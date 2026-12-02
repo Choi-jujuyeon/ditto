@@ -1,0 +1,68 @@
+name: build-and-deploy
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:            # 빌드가 필요 없는 변경은 Actions 를 돌리지 않는다 (k8s/ 만 바꾸면 Argo CD 가 바로 반영한다)
+      - "**.md"
+      - "docs/**"
+      - "hackathon/**"
+      - "k8s/**"
+  workflow_dispatch:
+
+concurrency:
+  group: deploy
+  cancel-in-progress: true   # 새 push 가 오면 이전 실행을 멈추고 마지막 커밋만 배포한다
+
+env:
+  AWS_REGION: ap-northeast-2
+  ECR_REPOSITORY: psh-22
+  APP_NAME: app
+
+permissions:
+  id-token: write   # GitHub OIDC 토큰 — AWS 액세스 키 없이 팀 ECR push Role 을 받는다
+  contents: write   # 새 이미지 태그를 k8s/deployment.yaml 에 커밋한다 (Argo CD 가 그 커밋을 클러스터에 반영)
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: AWS 자격 증명 (GitHub OIDC · ECR push 전용 Role)
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::881490135253:role/pre-skala-hackathon-psh-22-gha
+          aws-region: ${{ env.AWS_REGION }}
+
+      - name: ECR 로그인
+        id: ecr
+        uses: aws-actions/amazon-ecr-login@v2
+
+      - name: 이미지 이름
+        run: echo "IMAGE=${{ steps.ecr.outputs.registry }}/${ECR_REPOSITORY}:${APP_NAME}-${GITHUB_SHA::7}" >> "$GITHUB_ENV"
+
+      - name: Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: 이미지 빌드 · push (빌드 캐시 사용)
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          platforms: linux/amd64
+          push: true
+          tags: ${{ env.IMAGE }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+      - name: 배포 매니페스트 갱신 (클러스터 안 Argo CD 가 1~2분 안에 반영)
+        run: |
+          REPO_URI="${{ steps.ecr.outputs.registry }}/${ECR_REPOSITORY}"
+          sed -i -E "s#^([[:space:]]*image:[[:space:]]*)(IMAGE_URI|${REPO_URI}:${APP_NAME}-[0-9a-f]+)[[:space:]]*\$#\1${IMAGE}#" k8s/deployment.yaml
+          if git diff --quiet; then echo "k8s/deployment.yaml 에 바꿀 image 줄이 없음"; exit 1; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "deploy: ${IMAGE##*:} [skip ci]"
+          git pull --rebase origin main
+          git push origin HEAD:main

@@ -1,0 +1,16 @@
+/* Ditto의 소비자 화면이 사용하는 색과 글꼴. */
+:root {
+  --ditto-ink: #14194d;
+  --ditto-muted: #4a4f73;
+  --ditto-line: #e4e6f0;
+  --ditto-paper: #fff;
+  --ditto-wash: #f6f7fb;
+  --ditto-blue: #e1f0ff;
+  --ditto-pink: #ffe3f0;
+  --ditto-lilac: #eee5ff;
+  --ditto-yellow: #ffd92e;
+  --ditto-focus: #5846a1;
+  --ditto-shadow: rgb(20 25 77 / 8%);
+  --ditto-font: "Gmarket Sans", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --ditto-display: "Caprasimo", Georgia, serif;
+}

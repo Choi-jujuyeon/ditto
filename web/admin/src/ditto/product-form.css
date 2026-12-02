@@ -1,0 +1,7 @@
+.product-form fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: 18px; }
+.product-form label { display: grid; gap: 7px; color: #22264b; font-size: 15px; font-weight: 650; }
+.product-form input, .product-form textarea, .product-form select { width: 100%; box-sizing: border-box; min-height: 44px; border: 1px solid #c9cbd9; border-radius: 9px; padding: 10px 12px; color: #191b36; font: inherit; font-weight: 400; background: white; }
+.product-form textarea { resize: vertical; }
+.product-form :is(input,textarea,select):focus-visible { outline: 2px solid #6451d9; outline-offset: 2px; }
+.product-fields { display: grid; grid-template-columns: repeat(auto-fit,minmax(130px,1fr)); gap: 14px; }
+.product-form .pt-actions { margin-top: 24px; }

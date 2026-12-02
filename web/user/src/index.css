@@ -1,0 +1,33 @@
+@import "@shared/ditto/legacy.css";
+/* 디자인(Ditto)에 없는 예전 화면의 틀. 디자인 화면은 화면마다 style 을 갖고 있어서 여기 규칙이 닿지 않게 .app 안으로 묶는다. */
+.app,
+.app *,
+.app *::before,
+.app *::after {
+  box-sizing: border-box;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+}
+
+.onboarding-reaction {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 4px 14px;
+  font: inherit;
+  font-size: 22px;
+  color: #14194d;
+  background: white;
+  border: 1.5px solid #e4e6f0;
+  border-radius: 22px;
+  cursor: pointer;
+}
+.onboarding-reaction[aria-pressed="true"] {
+  background: #ffe3f0;
+  border: 2.5px solid currentColor;
+}
+.onboarding-reaction[aria-pressed="false"] svg { display: none; }

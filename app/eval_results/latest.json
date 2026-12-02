@@ -1,0 +1,793 @@
+{
+  "schema": 1,
+  "tasks": [
+    {
+      "task": "classify_signal",
+      "label": "구매 보류 사유 분류",
+      "rule": {
+        "correct": 27,
+        "ranAt": "2026-11-28T17:43:26+00:00",
+        "breakdown": [
+          {
+            "key": "trap",
+            "label": "함정 문장(낱말만 보면 틀리는 문장)",
+            "total": 25,
+            "correct": 7
+          }
+        ],
+        "misses": [
+          {
+            "id": "signals:6",
+            "text": "처음 써 보는 건데 100ml는 너무 많아요",
+            "expected": "SIZE",
+            "got": "OTHER"
+          },
+          {
+            "id": "signals:7",
+            "text": "같은 돈이면 아마존에서 더 싸게 살 수 있어요",
+            "expected": "PRICE",
+            "got": "OTHER"
+          },
+          {
+            "id": "signals:8",
+            "text": "향이 강하다는 후기가 있어서 제 취향일지 모르겠어요",
+            "expected": "FIT_ANXIETY",
+            "got": "OTHER"
+          },
+          {
+            "id": "signals:10",
+            "text": "선물 받은 선크림이 서랍에 두 개나 있어요",
+            "expected": "ALREADY_OWNED",
+            "got": "OTHER"
+          },
+          {
+            "id": "signals:12",
+            "text": "가격은 괜찮은데 안 맞을까 봐요",
+            "expected": "FIT_ANXIETY",
+            "got": "PRICE",
+            "tags": [
+              "trap"
+            ]
+          },
+          {
+            "id": "signals:13",
+            "text": "할인은 마음에 드는데 제 피부에 자극이 될까 걱정돼요",
+            "expected": "FIT_ANXIETY",
+            "got": "PRICE",
+            "tags": [
+              "trap"
+            ]
+          },
+          {
+            "id": "signals:14",
+            "text": "배송은 빠르다던데 트리트먼트 위에서 밀릴까 봐요",
+            "expected": "COMBO_CONCERN",
+            "got": "MIN_ORDER_SHIPPING",
+            "tags": [
+              "trap"
+            ]
+          },
+          {
+            "id": "signals:15",
+            "text": "집에서 쓰는 수분크림 위에 바르면 밀릴 것 같아요",
+            "expected": "COMBO_CONCERN",
+            "got": "ALREADY_OWNED",
+            "tags": [
+              "trap"
+            ]
+          },
+          {
+            "id": "signals:17",
+            "text": "세일 기간이라 사고 싶은데 아직 쓰던 게 남아 있어요",
+            "expected": "ALREADY_OWNED",
+            "got": "PRICE",
+            "tags": [
+              "trap"
+            ]
+          },
+          {
+            "id": "signals:18",
+            "text": "가격 차이는 별로 없고, 무료 배송 기준을 못 채워서 미뤘어요",
+            "expected": "MIN_ORDER_SHIPPING",
+            "got": "PRICE",
+            "tags": [
+              "trap"
+            ]
+          },
+          {
+            "id": "signals:19",
+            "text": "미니 사이즈가 있으면 좋겠지만, 사실은 제 피부에 맞을지가 제일 걱정이에요",
+            "expected": "FIT_ANXIETY",
+            "got": "SIZE",
+            "tags": [
+              "trap"
+            ]
+          },
+          {
+            "id": "signals:25",
+            "text": "피부에 잘 맞는 선크림을 이미 쓰고 있어요",
+            "expected": "ALREADY_OWNED",
+            "got": "FIT_ANXIETY",
+            "tags": [
+              "trap"
+            ]
+          },
+          {
+            "id": "signals:26",
+            "text": "가격은 착한데 저한테는 양이 너무 많아요",
+            "expected": "SIZE",
+            "got": "PRICE",
+            "tags": [
+              "trap"
+            ]
+          },
+          {
+            "id": "signals:32",
+            "text": "It's a big tube for something I've never tried",
+            "expected": "SIZE",
+            "got": "OTHER"
+          },
+          {
+            "id": "signals:33",
+            "text": "I can get it for less at Target",
+            "expected": "PRICE",
+            "got": "OTHER"
+          },
+          {
+            "id": "signals:36",
+            "text": "I got two sunscreens as gifts last month",
+            "expected": "ALREADY_OWNED",
+            "got": "OTHER"
+          },
+          {
+            "id": "signals:38",
+            "text": "The price is fine, I'm just worried it won't suit my skin",
+            "expected": "FIT_ANXIETY",
+            "got": "PRICE",
+            "tags": [
+              "trap"
+            ]
+          },
+          {
+            "id": "signals:39",
+            "text": "Love the sale, but I'm scared it'll break me out",
+            "expected": "FIT_ANXIETY",
+            "got": "PRICE",
+            "tags": [
+              "trap"
+            ]
+          },
+          {
+            "id": "signals:40",
+            "text": "Shipping is quick, but will it pill over my serum?",
+            "expected": "COMBO_CONCERN",
+            "got": "MIN_ORDER_SHIPPING",
+            "tags": [
+              "trap"
+            ]
+          },
+          {
+            "id": "signals:41",
+            "text": "Great price, but I already have two unopened sunscreens",
+            "expected": "ALREADY_OWNED",
+            "got": "PRICE",
+            "tags": [
+              "trap"
+            ]
+          },
+          {
+            "id": "signals:42",
+            "text": "The price is okay, but I'd have to add more items to hit the minimum for free shipping",
+            "expected": "MIN_ORDER_SHIPPING",
+            "got": "PRICE",
+            "tags": [
+              "trap"
+            ]
+          },
+          {
+            "id": "signals:43",
+            "text": "A mini size would be nice, but my real worry is whether it irritates my sensitive skin",
+            "expected": "FIT_ANXIETY",
+            "got": "SIZE",
+            "tags": [
+              "trap"
+            ]
+          },
+          {
+            "id": "signals:44",
+            "text": "I'm not sure I need 100 ml of something I've never tried",
+            "expected": "SIZE",
+            "got": "FIT_ANXIETY",
+            "tags": [
+              "trap"
+            ]
+          },
+          {
+            "id": "signals:48",
+            "text": "Shipping costs more than the sunscreen itself",
+            "expected": "MIN_ORDER_SHIPPING",
+            "got": "PRICE",
+            "tags": [
+              "trap"
+            ]
+          },
+          {
+            "id": "signals:51",
+            "text": "No complaints about the price, I simply have enough sunscreen at home",
+            "expected": "ALREADY_OWNED",
+            "got": "PRICE",
+            "tags": [
+              "trap"
+            ]
+          }
+        ]
+      },
+      "model": {
+        "correct": 52,
+        "ranAt": "2026-11-28T17:43:39+00:00",
+        "breakdown": [
+          {
+            "key": "trap",
+            "label": "함정 문장(낱말만 보면 틀리는 문장)",
+            "total": 25,
+            "correct": 25
+          }
+        ],
+        "misses": [],
+        "modelName": "gpt-4.1-2025-04-14",
+        "fallbackCount": 0,
+        "modelAnswered": 52,
+        "errorCodes": {},
+        "latencyMs": {
+          "count": 52,
+          "mean": 907,
+          "p50": 832,
+          "p95": 1646
+        },
+        "outputPath": {
+          "structured": 52,
+          "jsonObject": 0
+        },
+        "latencySamples": [
+          1844,
+          1835,
+          1646,
+          1626,
+          1082,
+          1284,
+          1077,
+          954,
+          894,
+          823,
+          659,
+          1024,
+          1183,
+          1317,
+          1282,
+          883,
+          721,
+          1077,
+          799,
+          694,
+          692,
+          706,
+          671,
+          648,
+          706,
+          682,
+          795,
+          895,
+          704,
+          904,
+          630,
+          898,
+          715,
+          774,
+          657,
+          666,
+          874,
+          676,
+          892,
+          671,
+          648,
+          914,
+          855,
+          694,
+          671,
+          841,
+          739,
+          686,
+          920,
+          964,
+          892,
+          769
+        ]
+      },
+      "dataFiles": [
+        "eval/data/signals.jsonl"
+      ],
+      "dataSha256": "cd4c5b6d88bf4ee5e241a060236f9fcbb9efc1190f270b364f9473b4b15066af",
+      "total": 52,
+      "reviewedCount": 0,
+      "labelsReviewed": false
+    },
+    {
+      "task": "extract_criteria",
+      "label": "Twin 기준 뽑기",
+      "rule": {
+        "correct": 18,
+        "ranAt": "2026-11-28T17:43:39+00:00",
+        "breakdown": [
+          {
+            "key": "condition",
+            "label": "조건이 붙은 문장(조건까지 맞힘)",
+            "total": 11,
+            "correct": 0
+          }
+        ],
+        "misses": [
+          {
+            "id": "criteria:6",
+            "text": "피부가 건성이에요",
+            "expected": [
+              {
+                "key": "skin_type",
+                "value": "dry"
+              }
+            ],
+            "got": []
+          },
+          {
+            "id": "criteria:7",
+            "text": "My skin is oily",
+            "expected": [
+              {
+                "key": "skin_type",
+                "value": "oily"
+              }
+            ],
+            "got": []
+          },
+          {
+            "id": "criteria:12",
+            "text": "할인보다 1+1이 더 끌려요",
+            "expected": [
+              {
+                "key": "benefit_pref",
+                "value": "ONE_PLUS_ONE"
+              }
+            ],
+            "got": []
+          },
+          {
+            "id": "criteria:13",
+            "text": "아침마다 거의 매일 보습제 위에 선크림을 겹쳐 발라요",
+            "expected": [
+              {
+                "key": "layering_frequency",
+                "value": "daily"
+              }
+            ],
+            "got": []
+          },
+          {
+            "id": "criteria:14",
+            "text": "I rarely layer skincare before sunscreen",
+            "expected": [
+              {
+                "key": "layering_frequency",
+                "value": "rarely"
+              }
+            ],
+            "got": []
+          },
+          {
+            "id": "criteria:15",
+            "text": "한 제품에 30달러까지는 쓸 수 있어요",
+            "expected": [
+              {
+                "key": "budget_usd",
+                "value": 30
+              }
+            ],
+            "got": []
+          },
+          {
+            "id": "criteria:16",
+            "text": "I don't want to spend more than $25 on one product",
+            "expected": [
+              {
+                "key": "budget_usd",
+                "value": 25
+              }
+            ],
+            "got": []
+          },
+          {
+            "id": "criteria:21",
+            "text": "가벼운 마음으로 샘플부터 받아 보고 싶어요",
+            "expected": [
+              {
+                "key": "benefit_pref",
+                "value": "SAMPLE_CHOICE"
+              }
+            ],
+            "got": [
+              {
+                "key": "texture",
+                "value": "light"
+              },
+              {
+                "key": "benefit_pref",
+                "value": "SAMPLE_CHOICE"
+              }
+            ]
+          },
+          {
+            "id": "criteria:22",
+            "text": "I already have a moisturizer I like",
+            "expected": [
+              {
+                "key": "owned_category",
+                "value": [
+                  "MOISTURIZER"
+                ]
+              }
+            ],
+            "got": [
+              {
+                "key": "texture",
+                "value": "moist"
+              },
+              {
+                "key": "owned_category",
+                "value": [
+                  "MOISTURIZER"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "criteria:24",
+            "text": "건성이라 겨울에는 꾸덕한 제형이 좋아요",
+            "expected": [
+              {
+                "key": "skin_type",
+                "value": "dry"
+              },
+              {
+                "key": "texture",
+                "value": "rich",
+                "condition": "겨울에는"
+              }
+            ],
+            "got": [
+              {
+                "key": "texture",
+                "value": "rich"
+              }
+            ],
+            "tags": [
+              "condition"
+            ]
+          },
+          {
+            "id": "criteria:26",
+            "text": "If it's for my morning routine, I want something light",
+            "expected": [
+              {
+                "key": "texture",
+                "value": "light",
+                "condition": "아침에 쓸 때"
+              }
+            ],
+            "got": [],
+            "tags": [
+              "condition"
+            ]
+          },
+          {
+            "id": "criteria:30",
+            "text": "I keep a gel cleanser and a toner at home already",
+            "expected": [
+              {
+                "key": "owned_category",
+                "value": [
+                  "CLEANSER",
+                  "TONER"
+                ]
+              }
+            ],
+            "got": [
+              {
+                "key": "owned_category",
+                "value": [
+                  "TONER"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "model": {
+        "correct": 28,
+        "ranAt": "2026-11-28T17:43:46+00:00",
+        "breakdown": [
+          {
+            "key": "condition",
+            "label": "조건이 붙은 문장(조건까지 맞힘)",
+            "total": 11,
+            "correct": 9
+          }
+        ],
+        "misses": [
+          {
+            "id": "criteria:4",
+            "text": "처음 쓰는 선크림이면 무향이 좋아요",
+            "expected": [
+              {
+                "key": "avoid_ingredient",
+                "value": "Fragrance",
+                "condition": "처음 쓰는 제품이면"
+              }
+            ],
+            "got": [
+              {
+                "key": "scent",
+                "value": "none",
+                "condition": "처음 쓰는 선크림이면"
+              }
+            ],
+            "tags": [
+              "condition"
+            ]
+          },
+          {
+            "id": "criteria:17",
+            "text": "Unscented is a must when I'm trying a new brand",
+            "expected": [
+              {
+                "key": "avoid_ingredient",
+                "value": "Fragrance",
+                "condition": "처음 써 보는 브랜드면"
+              }
+            ],
+            "got": [
+              {
+                "key": "scent",
+                "value": "none",
+                "condition": "trying a new brand"
+              }
+            ],
+            "tags": [
+              "condition"
+            ]
+          }
+        ],
+        "modelName": "gpt-4.1-2025-04-14",
+        "fallbackCount": 0,
+        "modelAnswered": 30,
+        "errorCodes": {},
+        "latencyMs": {
+          "count": 30,
+          "mean": 981,
+          "p50": 961,
+          "p95": 1192
+        },
+        "outputPath": {
+          "structured": 30,
+          "jsonObject": 0
+        },
+        "latencySamples": [
+          936,
+          1025,
+          979,
+          1134,
+          962,
+          831,
+          867,
+          925,
+          1201,
+          960,
+          1169,
+          977,
+          1085,
+          1083,
+          1121,
+          851,
+          1192,
+          930,
+          821,
+          776,
+          886,
+          822,
+          860,
+          1175,
+          882,
+          1132,
+          1058,
+          1088,
+          815,
+          876
+        ]
+      },
+      "dataFiles": [
+        "eval/data/criteria.jsonl"
+      ],
+      "dataSha256": "abc5f593de21b30dcc28f439869428ba552fcb78b8fd10206a6ecc089dbe4e1e",
+      "total": 30,
+      "reviewedCount": 0,
+      "labelsReviewed": false
+    },
+    {
+      "task": "extract_competitor_offer",
+      "label": "경쟁사 조건 뽑기",
+      "rule": {
+        "correct": 2,
+        "ranAt": "2026-11-28T17:43:47+00:00",
+        "breakdown": [],
+        "misses": [
+          {
+            "id": "offers:brightleaf",
+            "text": "Brightleaf Beauty member update\nNew members save 15% on their first order.\nFree standard shipping on U.S. orders over $40.",
+            "expected": [
+              {
+                "discountPct": 15
+              },
+              {
+                "freeShippingThresholdUsd": 40
+              }
+            ],
+            "got": [
+              {
+                "freeShippingThresholdUsd": 40.0
+              }
+            ]
+          },
+          {
+            "id": "offers:pinecove",
+            "text": "Pinecove Cosmetics holiday deal\nTake $12 off when you spend $60 or more. Use code COVE12 at checkout.\nOrders under $35 have a $5.95 shipping fee. Orders of $35 and up ship free.",
+            "expected": [
+              {
+                "discountUsd": 12,
+                "minOrderUsd": 60
+              },
+              {
+                "freeShippingThresholdUsd": 35
+              }
+            ],
+            "got": [
+              {
+                "discountUsd": 12.0
+              }
+            ]
+          },
+          {
+            "id": "offers:sunpath",
+            "text": "Sunpath Beauty gift event\nSpend $75 and get a free travel-size cleanser. Limit one per customer.\nFree shipping on all orders of $25 or more.",
+            "expected": [
+              {
+                "minOrderUsd": 75
+              },
+              {
+                "freeShippingThresholdUsd": 25
+              }
+            ],
+            "got": [
+              {
+                "freeShippingThresholdUsd": 25.0
+              }
+            ]
+          },
+          {
+            "id": "offers:tidewell",
+            "text": "Tidewell Beauty Supply weekly pick\nTidewell Daily Sun Fluid SPF 50 (50 ml) is $18.\nBuy two and get 10% off both.",
+            "expected": [
+              {
+                "priceUsd": 18,
+                "volumeMl": 50
+              },
+              {
+                "discountPct": 10
+              }
+            ],
+            "got": [
+              {
+                "discountPct": 10.0
+              }
+            ]
+          }
+        ]
+      },
+      "model": {
+        "correct": 6,
+        "ranAt": "2026-11-28T17:43:50+00:00",
+        "breakdown": [],
+        "misses": [],
+        "modelName": "gpt-4.1-2025-04-14",
+        "fallbackCount": 0,
+        "modelAnswered": 6,
+        "errorCodes": {},
+        "latencyMs": {
+          "count": 6,
+          "mean": 1703,
+          "p50": 1624,
+          "p95": 2060
+        },
+        "outputPath": {
+          "structured": 6,
+          "jsonObject": 0
+        },
+        "latencySamples": [
+          1783,
+          1669,
+          1564,
+          2060,
+          1563,
+          1578
+        ]
+      },
+      "dataFiles": [
+        "eval/data/offers/brightleaf.json",
+        "eval/data/offers/brightleaf.txt",
+        "eval/data/offers/glowmart.json",
+        "eval/data/offers/glowmart.txt",
+        "eval/data/offers/pinecove.json",
+        "eval/data/offers/pinecove.txt",
+        "eval/data/offers/sokoglam.json",
+        "eval/data/offers/sokoglam.txt",
+        "eval/data/offers/sunpath.json",
+        "eval/data/offers/sunpath.txt",
+        "eval/data/offers/tidewell.json",
+        "eval/data/offers/tidewell.txt"
+      ],
+      "dataSha256": "342ca0f87c0ae41b0b919057853f01ae8cdc7e544ebb2bf8e90403d74b0ab4f2",
+      "total": 6,
+      "reviewedCount": 0,
+      "labelsReviewed": false
+    }
+  ],
+  "notMeasured": [],
+  "toolCall": {
+    "task": "tool_call",
+    "label": "Twin 도구 호출",
+    "model": {
+      "modelName": "gpt-4.1-2025-04-14",
+      "ranAt": "2026-11-28T17:43:53+00:00",
+      "total": 4,
+      "accepted": 4,
+      "choseTool": 4,
+      "namesValid": 4,
+      "argsJson": 4,
+      "errorCodes": {},
+      "toolsChosen": {
+        "get_product": 1,
+        "get_routine": 1,
+        "get_twin": 2
+      },
+      "latencyMs": {
+        "count": 4,
+        "mean": 729,
+        "p50": 731,
+        "p95": 780
+      },
+      "latencySamples": [
+        780,
+        673,
+        717,
+        745
+      ],
+      "misses": []
+    }
+  },
+  "modelRun": {
+    "modelName": "gpt-4.1-2025-04-14",
+    "ranAt": "2026-11-28T17:43:53+00:00",
+    "latencyMs": {
+      "count": 92,
+      "mean": 975,
+      "p50": 892,
+      "p95": 1669
+    }
+  }
+}

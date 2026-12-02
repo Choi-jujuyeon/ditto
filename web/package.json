@@ -1,0 +1,16 @@
+{
+  "name": "trend-twin-web",
+  "private": true,
+  "workspaces": [
+    "user",
+    "admin"
+  ],
+  "scripts": {
+    "test:i18n": "node --test shared/localize-jsx.test.mjs shared/wired-pages.test.mjs",
+    "build": "npm run build -w user && npm run build -w admin",
+    "gen:api": "npm run gen:api -w user && npm run gen:api -w admin"
+  },
+  "devDependencies": {
+    "playwright-core": "1.56.1"
+  }
+}

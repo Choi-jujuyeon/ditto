@@ -1,0 +1,83 @@
+/* Ditto 디자인의 글꼴과 움직임. 디자인 파일의 <style>을 그대로 모았다. */
+@font-face{font-family:'Caprasimo';src:url(./fonts/caprasimo-400.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'DM Sans';src:url(./fonts/dm-sans-400.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'DM Sans';src:url(./fonts/dm-sans-500.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'DM Sans';src:url(./fonts/dm-sans-700.woff2) format('woff2');font-weight:700;font-display:swap}
+/* 한글 글꼴: G마켓 산스. 디자인은 획이 가는 손글씨 글꼴(온글잎 콘콘)의 크기에 맞춰져 있어서
+   size-adjust 로 글자를 줄여 줄바꿈과 칸 크기가 디자인과 맞게 한다. 400 은 Medium, 700 은 Bold 를 쓴다 */
+@font-face{font-family:'Gmarket Sans';src:url(./fonts/gmarket-sans-Light.woff2) format('woff2');font-weight:300;font-display:swap;size-adjust:84%}
+@font-face{font-family:'Gmarket Sans';src:url(./fonts/gmarket-sans-Medium.woff2) format('woff2');font-weight:400 500;font-display:swap;size-adjust:84%}
+@font-face{font-family:'Gmarket Sans';src:url(./fonts/gmarket-sans-Bold.woff2) format('woff2');font-weight:600 800;font-display:swap;size-adjust:84%}
+
+body{margin:0}
+/* 제품 그림은 칸의 비율과 달라도 찌그러지지 않게 한다 */
+img{object-fit:contain}
+/* 디자인 화면의 맨 바깥 div(인라인 overflow: hidden). hidden 은 포커스나 scrollIntoView 의 가로 스크롤을 막지 못해
+   검색 칸에 글자를 넣으면 화면 전체가 왼쪽으로 밀린 채 남았다. clip 은 스크롤 상자를 만들지 않아 프로그램 스크롤도 막는다.
+   두 방향 모두 clip 이어야 한다(한쪽만 clip 이면 hidden 으로 계산된다). 세로는 원래도 창이 스크롤했고 이 div 는 내용만큼 늘어나므로 달라지지 않는다 */
+#root > div[style*="overflow: hidden"]{overflow:clip !important}
+/* 자료를 기다리는 동안과 실패했을 때는 디자인의 예시 내용을 가린다(runtime.ts 의 useWireGate). 자리는 그대로 둔다 */
+[data-wait][data-body],[data-wait] [data-body]{visibility:hidden}
+/* 인쇄(리포트 저장): 배경색과 그림을 그대로 찍고, 1920 너비의 화면을 종이 너비에 맞춘다 */
+@media print{
+@page{size:A4;margin:0}
+*{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important;animation:none!important}
+html{zoom:0.41!important;--ditto-vh:0px!important}
+#root > div[style*="overflow: hidden"]{min-height:0!important;overflow:visible!important}
+[data-print],[data-toastbox],[aria-haspopup="dialog"]{display:none!important}
+}
+h1{text-wrap:balance}
+@keyframes drop{0%{opacity:0;transform:translateY(-160px) rotate(var(--r,0deg))}60%{opacity:1}100%{opacity:1;transform:translateY(0) rotate(var(--r,0deg))}}
+@keyframes rise{0%{opacity:0;transform:translateY(18px)}100%{opacity:1;transform:translateY(0)}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pop{0%{opacity:0;transform:scale(.85)}100%{opacity:1;transform:scale(1)}}
+@keyframes grow{0%{transform:scaleX(0)}100%{transform:scaleX(1)}}
+@keyframes blink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.08)}}
+@keyframes tilt{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+@keyframes ping{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.45);opacity:0}}
+@keyframes glow{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:.95;transform:scale(1.08)}}
+@keyframes look{0%,35%{transform:translate(0,0)}45%,70%{transform:translate(18%,-6%)}80%,100%{transform:translate(0,0)}}
+@keyframes typing{0%,60%,100%{transform:translateY(0);opacity:.4}30%{transform:translateY(-6px);opacity:1}}
+@keyframes brow{0%,80%,100%{transform:translateY(0)}88%{transform:translateY(-22%)}}
+@keyframes dewin{0%{opacity:.55}100%{opacity:1}}
+@keyframes fadein{0%{opacity:0;transform:translateY(18px);filter:blur(10px)}100%{opacity:1;transform:translateY(0);filter:blur(0)}}
+@keyframes fadeout{to{opacity:0}}
+@keyframes botfloat{0%,100%{transform:translate(0,0) rotate(0deg)}25%{transform:translate(calc(var(--bu,1px)*-10),calc(var(--bu,1px)*-22)) rotate(-5deg)}50%{transform:translate(0,calc(var(--bu,1px)*-32)) rotate(0deg)}75%{transform:translate(calc(var(--bu,1px)*10),calc(var(--bu,1px)*-18)) rotate(5deg)}}
+@keyframes botshadow{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.62);opacity:.45}}
+@keyframes botsquash{0%,100%{transform:scale(1.04,.96)}12%{transform:scale(1,1)}50%{transform:scale(.98,1.02)}88%{transform:scale(1,1)}}
+@keyframes boteyes{0%,20%{transform:translate(0,0)}28%,45%{transform:translate(calc(var(--bu,1px)*-14),calc(var(--bu,1px)*-4))}55%,72%{transform:translate(calc(var(--bu,1px)*14),calc(var(--bu,1px)*-2))}80%,100%{transform:translate(0,0)}}
+@keyframes twinkle{0%,100%{opacity:.35;transform:scale(.7)}50%{opacity:1;transform:scale(1.15)}}
+.botsquash{clip-path:circle(50% at 50% 50%)}
+@media (prefers-reduced-motion: no-preference){
+.drop{animation:drop .8s cubic-bezier(.3,1.5,.5,1) both}
+.rise{animation:rise .5s cubic-bezier(.2,.9,.3,1.2) both}
+.float{animation:floaty 4s ease-in-out infinite}
+.spin{animation:spin 14s linear infinite;transform-origin:50% 50%}
+.pop{animation:pop .5s cubic-bezier(.3,1.6,.5,1) both}
+.grow{animation:grow .8s cubic-bezier(.2,.9,.3,1) both;transform-origin:0 50%}
+.cta{transition:transform .15s}
+.cta:hover{transform:scale(1.03)}
+.cta:active{transform:scale(.96)}
+.blink{animation:blink 4.6s infinite;transform-origin:50% 50%}
+.tilt{animation:tilt 6s ease-in-out infinite;transform-origin:50% 90%}
+.ping{animation:ping 2.2s ease-out infinite}
+.glow{animation:glow 3.5s ease-in-out infinite}
+.look{animation:look 7s ease-in-out infinite}
+.dot1{animation:typing 1.2s infinite}
+.dot2{animation:typing 1.2s .2s infinite}
+.dot3{animation:typing 1.2s .4s infinite}
+.orbit{animation:spin 22s linear infinite;transform-origin:50% 50%}
+.counter{animation:spin 22s linear infinite reverse}
+.brow{animation:brow 6s ease-in-out infinite}
+.dewin{animation:dewin 2.4s ease-in-out infinite alternate}
+.fadein{animation:fadein 1.4s cubic-bezier(.2,.8,.2,1) .2s both}
+.fadein2{animation:fadein 1.4s cubic-bezier(.2,.8,.2,1) .9s both}
+.splash{animation:fadeout .6s ease-in 3s forwards}
+.botfloat{animation:botfloat 5.2s ease-in-out infinite}
+.botshadow{animation:botshadow 5.2s ease-in-out infinite;transform-origin:50% 50%}
+.botsquash{animation:botsquash 5.2s ease-in-out infinite;transform-origin:50% 100%}
+.boteyes{animation:boteyes 7s ease-in-out infinite}
+.botorbit{animation:spin 9s linear infinite;transform-origin:50% 50%}
+.twinkle{animation:twinkle 1.8s ease-in-out infinite}
+}

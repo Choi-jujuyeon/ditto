@@ -1,0 +1,104 @@
+{
+  "products": [
+    {
+      "id": "prd_sun_a", "brand": "가상 브랜드 가", "name": "A 선크림", "category": "SUNSCREEN",
+      "price_usd": 18.00, "volume_ml": 50, "unit_cost_usd": 6.00, "sample_cost_usd": null,
+      "texture": "light", "finish": "natural", "scent": "none",
+      "key_ingredients": ["Niacinamide", "Centella Asiatica Extract", "Panthenol"],
+      "full_ingredients": "Water, Ethylhexyl Methoxycinnamate, Dibutyl Adipate, Propanediol, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Niacinamide, Butylene Glycol, Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, Glycerin, Centella Asiatica Extract, Panthenol, Sodium Hyaluronate, Carbomer, Tromethamine, Ethylhexylglycerin, 1,2-Hexanediol, Adenosine, Tocopherol, Disodium EDTA",
+      "usage_note": "스킨케어 마지막 단계에서 얼굴 전체에 펴 바른다. 아침에는 수분크림 다음에 바른다.",
+      "set_items": null, "source_url": null, "data_label": "SAMPLE"
+    },
+    {
+      "id": "prd_sun_b", "brand": "가상 브랜드 나", "name": "B 선크림", "category": "SUNSCREEN",
+      "price_usd": 18.00, "volume_ml": 50, "unit_cost_usd": 6.50, "sample_cost_usd": null,
+      "texture": "moist", "finish": "dewy", "scent": "none",
+      "key_ingredients": ["Squalane", "Ceramide NP", "Butyrospermum Parkii (Shea) Butter"],
+      "full_ingredients": "Water, Homosalate, Ethylhexyl Salicylate, Glycerin, Butyloctyl Salicylate, Caprylic/Capric Triglyceride, Squalane, Cetearyl Alcohol, Butyrospermum Parkii (Shea) Butter, Ceramide NP, Glyceryl Stearate, Hydroxyacetophenone, Xanthan Gum, Allantoin, Tocopherol, 1,2-Hexanediol",
+      "usage_note": "크림 제형이라 손바닥에서 살짝 데운 뒤 펴 바른다.",
+      "set_items": null, "source_url": null, "data_label": "SAMPLE"
+    },
+    {
+      "id": "prd_sun_c", "brand": "가상 브랜드 다", "name": "C 선크림", "category": "SUNSCREEN",
+      "price_usd": 15.00, "volume_ml": 60, "unit_cost_usd": 5.00, "sample_cost_usd": null,
+      "texture": "gel", "finish": "matte", "scent": "none",
+      "key_ingredients": ["Silica", "Zinc PCA", "Camellia Sinensis Leaf Extract"],
+      "full_ingredients": "Water, Ethylhexyl Methoxycinnamate, Silica, Ethylhexyl Triazone, Methyl Methacrylate Crosspolymer, Butylene Glycol, Dimethicone, Zinc PCA, Camellia Sinensis Leaf Extract, Polyacrylate Crosspolymer-6, Ammonium Acryloyldimethyltaurate/VP Copolymer, Caprylyl Glycol, Ethylhexylglycerin, Disodium EDTA",
+      "usage_note": "젤 제형. 얇게 한 번 바르고 필요하면 한 번 더 겹쳐 바른다.",
+      "set_items": null, "source_url": null, "data_label": "SAMPLE"
+    },
+    {
+      "id": "prd_sun_d", "brand": "가상 브랜드 라", "name": "D 선크림", "category": "SUNSCREEN",
+      "price_usd": 22.00, "volume_ml": 50, "unit_cost_usd": 7.50, "sample_cost_usd": null,
+      "texture": "light_cream", "finish": "natural", "scent": "floral",
+      "key_ingredients": ["Rosa Damascena Flower Water", "Glycerin"],
+      "full_ingredients": "Water, Ethylhexyl Methoxycinnamate, Cyclopentasiloxane, Glycerin, Titanium Dioxide, Butylene Glycol, Rosa Damascena Flower Water, Cetyl PEG/PPG-10/1 Dimethicone, Sodium Chloride, Aluminum Hydroxide, Stearic Acid, Fragrance, Phenoxyethanol, Tocopherol",
+      "usage_note": "꽃 향이 있다. 캐릭터 협업 한정 포장.",
+      "set_items": null, "source_url": null, "data_label": "SAMPLE"
+    },
+    {
+      "id": "prd_sun_e", "brand": "가상 브랜드 마", "name": "E 선크림", "category": "SUNSCREEN",
+      "price_usd": 14.00, "volume_ml": 40, "unit_cost_usd": 4.20, "sample_cost_usd": null,
+      "texture": "milky", "finish": "natural", "scent": "none",
+      "key_ingredients": ["Zinc Oxide", "Titanium Dioxide", "Niacinamide"],
+      "full_ingredients": "Water, Zinc Oxide, Titanium Dioxide, Cyclopentasiloxane, Butylene Glycol, Caprylyl Methicone, Niacinamide, Lauryl PEG-9 Polydimethylsiloxyethyl Dimethicone, Magnesium Sulfate, Disteardimonium Hectorite, Triethoxycaprylylsilane, Aluminum Hydroxide, Stearic Acid, Ethylhexylglycerin, Caprylyl Glycol",
+      "usage_note": "사용 전에 흔든 뒤 아침 루틴 마지막에 고르게 펴 바른다.",
+      "set_items": null, "source_url": null, "data_label": "SAMPLE"
+    },
+    {
+      "id": "prd_moist_a", "brand": "가상 브랜드 가", "name": "A 수분크림", "category": "MOISTURIZER",
+      "price_usd": 22.00, "volume_ml": 50, "unit_cost_usd": 7.00, "sample_cost_usd": null,
+      "texture": "gel_cream", "finish": "natural", "scent": "none",
+      "key_ingredients": ["Sodium Hyaluronate", "Panthenol", "Betaine"],
+      "full_ingredients": "Water, Glycerin, Butylene Glycol, Dipropylene Glycol, Betaine, Sodium Hyaluronate, Panthenol, Carbomer, Arginine, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Allantoin, 1,2-Hexanediol, Ethylhexylglycerin, Disodium EDTA",
+      "usage_note": "아침과 저녁 스킨케어 마지막 단계. 아침에는 선크림 전에 바른다.",
+      "set_items": null, "source_url": null, "data_label": "SAMPLE"
+    },
+    {
+      "id": "prd_moist_b", "brand": "가상 브랜드 바", "name": "B 수분크림", "category": "MOISTURIZER",
+      "price_usd": 24.00, "volume_ml": 60, "unit_cost_usd": 7.80, "sample_cost_usd": 1.50,
+      "texture": "rich", "finish": "dewy", "scent": "none",
+      "key_ingredients": ["Ceramide NP", "Squalane", "Cholesterol"],
+      "full_ingredients": "Water, Glycerin, Caprylic/Capric Triglyceride, Cetearyl Alcohol, Butyrospermum Parkii (Shea) Butter, Squalane, Ceramide NP, Cholesterol, Glyceryl Stearate, PEG-100 Stearate, Hydrogenated Lecithin, Dimethicone, Xanthan Gum, 1,2-Hexanediol, Tocopherol",
+      "usage_note": "되직한 크림. 저녁에 바르는 것을 권한다.",
+      "set_items": null, "source_url": null, "data_label": "SAMPLE"
+    },
+    {
+      "id": "prd_treatment_a", "brand": "가상 브랜드 사", "name": "A 진정 트리트먼트", "category": "TREATMENT",
+      "price_usd": 26.00, "volume_ml": 30, "unit_cost_usd": 8.50, "sample_cost_usd": null,
+      "texture": "watery", "finish": "natural", "scent": "none",
+      "key_ingredients": ["Panthenol", "Centella Asiatica Extract"],
+      "full_ingredients": "Water, Glycerin, Propanediol, Panthenol, Centella Asiatica Extract, 1,2-Hexanediol, Carbomer, Arginine",
+      "usage_note": "세안 후 소량을 펴 바른 뒤 크림과 선크림을 바른다.",
+      "set_items": null, "source_url": null, "data_label": "SAMPLE"
+    },
+    {
+      "id": "prd_eye_a", "brand": "가상 브랜드 아", "name": "A 아이크림", "category": "EYE_CARE",
+      "price_usd": 32.00, "volume_ml": 15, "unit_cost_usd": 10.00, "sample_cost_usd": null,
+      "texture": "light_cream", "finish": "natural", "scent": "none",
+      "key_ingredients": ["Squalane", "Panthenol"],
+      "full_ingredients": "Water, Glycerin, Caprylic/Capric Triglyceride, Squalane, Cetearyl Alcohol, Panthenol, Glyceryl Stearate, Xanthan Gum, Tocopherol",
+      "usage_note": "스킨케어 단계에서 눈가에 소량을 펴 바른다.",
+      "set_items": null, "source_url": null, "data_label": "SAMPLE"
+    },
+    {
+      "id": "prd_serum_a", "brand": "가상 브랜드 자", "name": "A 세럼", "category": "SERUM",
+      "price_usd": 28.00, "volume_ml": 30, "unit_cost_usd": 9.00, "sample_cost_usd": 1.50,
+      "texture": "watery", "finish": "natural", "scent": "herbal",
+      "key_ingredients": ["Niacinamide", "Sodium Hyaluronate", "Rosmarinus Officinalis (Rosemary) Leaf Extract"],
+      "full_ingredients": "Water, Butylene Glycol, Glycerin, Rosmarinus Officinalis (Rosemary) Leaf Extract, Lavandula Angustifolia (Lavender) Flower Water, Niacinamide, Sodium Hyaluronate, Carbomer, Arginine, Fragrance, Ethylhexylglycerin, 1,2-Hexanediol, Disodium EDTA",
+      "usage_note": "토너 다음 단계에 두세 방울. 허브 향이 있다.",
+      "set_items": null, "source_url": null, "data_label": "SAMPLE"
+    },
+    {
+      "id": "prd_set_sun_moist", "brand": "가상 브랜드 가", "name": "A 선크림 수분크림 기획 세트", "category": "SET",
+      "price_usd": 40.00, "volume_ml": null, "unit_cost_usd": 13.00, "sample_cost_usd": null,
+      "texture": null, "finish": null, "scent": "none",
+      "key_ingredients": ["Niacinamide", "Centella Asiatica Extract", "Panthenol", "Sodium Hyaluronate", "Betaine"],
+      "full_ingredients": "[A 선크림] Water, Ethylhexyl Methoxycinnamate, Dibutyl Adipate, Propanediol, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Niacinamide, Butylene Glycol, Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, Glycerin, Centella Asiatica Extract, Panthenol, Sodium Hyaluronate, Carbomer, Tromethamine, Ethylhexylglycerin, 1,2-Hexanediol, Adenosine, Tocopherol, Disodium EDTA / [A 수분크림] Water, Glycerin, Butylene Glycol, Dipropylene Glycol, Betaine, Sodium Hyaluronate, Panthenol, Carbomer, Arginine, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Allantoin, 1,2-Hexanediol, Ethylhexylglycerin, Disodium EDTA",
+      "usage_note": "A 선크림 50mL와 A 수분크림 50mL 구성. 아침에 수분크림, 선크림 순서로 쓴다.",
+      "set_items": [{ "productId": "prd_sun_a", "volumeMl": 50 }, { "productId": "prd_moist_a", "volumeMl": 50 }],
+      "source_url": null, "data_label": "SAMPLE"
+    }
+  ]
+}

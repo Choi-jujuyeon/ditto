@@ -1,0 +1,51 @@
+{
+  "competitors": [
+    { "id": "cmp_own", "name": "올리브영 미국 온라인몰", "site_url": null, "is_own": true, "positioning_note": null, "positioning_quotes": [], "data_label": "REAL" },
+    { "id": "cmp_sokoglam", "name": "Soko Glam", "site_url": "https://sokoglam.com", "is_own": false, "positioning_note": null, "positioning_quotes": [], "data_label": "REAL" },
+    { "id": "cmp_ulta", "name": "Ulta Beauty", "site_url": "https://www.ulta.com", "is_own": false, "positioning_note": null, "positioning_quotes": [], "data_label": "SAMPLE" },
+    { "id": "cmp_amazon", "name": "Amazon", "site_url": "https://www.amazon.com", "is_own": false, "positioning_note": null, "positioning_quotes": [], "data_label": "SAMPLE" },
+    { "id": "cmp_target", "name": "Target", "site_url": "https://www.target.com", "is_own": false, "positioning_note": null, "positioning_quotes": [], "data_label": "SAMPLE" }
+  ],
+  "competitor_offers": [
+    {
+      "id": "off_sokoglam_welcome", "competitor_id": "cmp_sokoglam", "offer_type": "NEW_CUSTOMER", "product_ref": null,
+      "price_usd": null, "volume_ml": null, "benefit_text": "20달러 할인",
+      "discount_usd": 20.00, "discount_pct": null, "min_order_usd": 50.00, "free_shipping_threshold_usd": null,
+      "condition_text": "고객당 한 번",
+      "source_url": "https://sokoglam.com/pages/faqs",
+      "source_quotes": { "min_order_usd": "Use code HELLOSOKO! at checkout to receive $20 off orders of $50 or more." },
+      "quotes_verified": { "min_order_usd": true },
+      "checked_at": "2026-11-28", "status": "ACTIVE", "data_label": "REAL"
+    },
+    {
+      "id": "off_sokoglam_gift", "competitor_id": "cmp_sokoglam", "offer_type": "GIFT", "product_ref": null,
+      "price_usd": null, "volume_ml": null, "benefit_text": "미니 미스트 증정",
+      "discount_usd": null, "discount_pct": null, "min_order_usd": 80.00, "free_shipping_threshold_usd": null,
+      "condition_text": "80달러 이상 구매",
+      "source_url": "https://sokoglam.com/pages/faqs",
+      "source_quotes": { "gift": "Get a FREE Mini Knours Mist When You Spend $80" },
+      "quotes_verified": { "gift": true },
+      "checked_at": "2026-11-28", "status": "ACTIVE", "data_label": "REAL"
+    },
+    {
+      "id": "off_sokoglam_shipping", "competitor_id": "cmp_sokoglam", "offer_type": "SHIPPING", "product_ref": null,
+      "price_usd": null, "volume_ml": null, "benefit_text": "미국 주문 50달러 초과 무료 배송",
+      "discount_usd": null, "discount_pct": null, "min_order_usd": null, "free_shipping_threshold_usd": 50.00,
+      "condition_text": "미국 주문 기준",
+      "source_url": "https://sokoglam.com/pages/faqs",
+      "source_quotes": { "free_shipping_threshold_usd": "Free standard shipping is available for U.S. orders over $50 and International orders over $75." },
+      "quotes_verified": { "free_shipping_threshold_usd": true },
+      "checked_at": "2026-11-28", "status": "ACTIVE", "data_label": "REAL"
+    },
+    {
+      "id": "off_own_shipping", "competitor_id": "cmp_own", "offer_type": "SHIPPING", "product_ref": null,
+      "price_usd": null, "volume_ml": null, "benefit_text": "가입 시 샘플 키트",
+      "discount_usd": null, "discount_pct": null, "min_order_usd": null, "free_shipping_threshold_usd": 35.00,
+      "condition_text": null,
+      "source_url": "https://corp.oliveyoung.com/en/newsroom/press/178",
+      "source_quotes": {},
+      "quotes_verified": {},
+      "checked_at": "2026-05-29", "status": "ACTIVE", "data_label": "REAL"
+    }
+  ]
+}

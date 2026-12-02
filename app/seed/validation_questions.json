@@ -1,0 +1,85 @@
+{
+  "validation_questions": [
+    { "id": "vq_cal_01", "pool": "CALIBRATION", "prompt": "A 선크림을 처음 산다면 어떤 조건을 고르겠어요?", "options": [
+      { "key": "A", "label": "A 선크림 30% 할인", "promotionType": "DISCOUNT", "productId": "prd_sun_a" },
+      { "key": "B", "label": "D 선크림과 캐릭터 파우치 증정", "promotionType": "COLLAB_GIFT", "productId": "prd_sun_d" },
+      { "key": "C", "label": "A 선크림과 A 수분크림 세트 15% 할인", "promotionType": "BUNDLE_DISCOUNT", "productId": "prd_set_sun_moist" },
+      { "key": "D", "label": "구매하지 않음" } ], "data_label": "SAMPLE" },
+    { "id": "vq_cal_02", "pool": "CALIBRATION", "prompt": "선크림 하나만 사려는데 혜택을 하나 고를 수 있다면?", "options": [
+      { "key": "A", "label": "A 선크림 단품 10% 할인", "promotionType": "DISCOUNT", "productId": "prd_sun_a" },
+      { "key": "B", "label": "A 선크림 정가에 원하는 샘플 하나", "promotionType": "SAMPLE_CHOICE", "productId": "prd_sun_a" },
+      { "key": "C", "label": "E 선크림 1+1", "promotionType": "ONE_PLUS_ONE", "productId": "prd_sun_e" },
+      { "key": "D", "label": "구매하지 않음" } ], "data_label": "SAMPLE" },
+    { "id": "vq_cal_03", "pool": "CALIBRATION", "prompt": "집에 수분크림이 반 통 남아 있을 때 어떤 구성을 고르겠어요?", "options": [
+      { "key": "A", "label": "A 선크림 단품 정가", "productId": "prd_sun_a" },
+      { "key": "B", "label": "선크림 수분크림 기획 세트 15% 할인", "promotionType": "BUNDLE_DISCOUNT", "productId": "prd_set_sun_moist" },
+      { "key": "C", "label": "A 선크림과 B 수분크림 샘플", "promotionType": "SAMPLE_CHOICE", "productId": "prd_sun_a" },
+      { "key": "D", "label": "구매하지 않음" } ], "data_label": "SAMPLE" },
+    { "id": "vq_cal_04", "pool": "CALIBRATION", "prompt": "아침마다 트리트먼트을 쓴다면 어떤 선크림 조건이 끌리나요?", "options": [
+      { "key": "A", "label": "B 선크림 단품 정가", "productId": "prd_sun_b" },
+      { "key": "B", "label": "C 선크림과 미니 클렌징폼 증정", "promotionType": "GIFT", "productId": "prd_sun_c" },
+      { "key": "C", "label": "A 진정 트리트먼트 20% 할인 (선크림은 다음에)", "promotionType": "DISCOUNT", "productId": "prd_treatment_a" },
+      { "key": "D", "label": "구매하지 않음" } ], "data_label": "SAMPLE" },
+    { "id": "vq_cal_05", "pool": "CALIBRATION", "prompt": "향이 있는 제품의 할인이 더 크다면 어떻게 하겠어요?", "options": [
+      { "key": "A", "label": "향이 있는 D 선크림 30% 할인", "promotionType": "DISCOUNT", "productId": "prd_sun_d" },
+      { "key": "B", "label": "향이 없는 A 선크림 정가", "productId": "prd_sun_a" },
+      { "key": "C", "label": "향이 없는 C 선크림 10% 할인", "promotionType": "DISCOUNT", "productId": "prd_sun_c" },
+      { "key": "D", "label": "구매하지 않음" } ], "data_label": "SAMPLE" },
+    { "id": "vq_cal_06", "pool": "CALIBRATION", "prompt": "이번 달 선크림 예산이 20달러라면 무엇을 고르겠어요?", "options": [
+      { "key": "A", "label": "E 선크림 1+1 (14달러)", "promotionType": "ONE_PLUS_ONE", "productId": "prd_sun_e" },
+      { "key": "B", "label": "A 선크림 단품 (18달러)", "productId": "prd_sun_a" },
+      { "key": "C", "label": "B 선크림 단품과 샘플 하나 (18달러)", "promotionType": "SAMPLE_CHOICE", "productId": "prd_sun_b" },
+      { "key": "D", "label": "구매하지 않음" } ], "data_label": "SAMPLE" },
+    { "id": "vq_cal_07", "pool": "CALIBRATION", "prompt": "좋아하는 캐릭터의 굿즈를 주는 행사가 있다면?", "options": [
+      { "key": "A", "label": "D 선크림과 캐릭터 파우치", "promotionType": "COLLAB_GIFT", "productId": "prd_sun_d" },
+      { "key": "B", "label": "A 선크림 30% 할인", "promotionType": "DISCOUNT", "productId": "prd_sun_a" },
+      { "key": "C", "label": "C 선크림과 무지 파우치 증정", "promotionType": "GIFT", "productId": "prd_sun_c" },
+      { "key": "D", "label": "구매하지 않음" } ], "data_label": "SAMPLE" },
+    { "id": "vq_cal_08", "pool": "CALIBRATION", "prompt": "처음 써 보는 세럼이 30mL 정품으로만 나온다면?", "options": [
+      { "key": "A", "label": "A 세럼 정품 구매", "productId": "prd_serum_a" },
+      { "key": "B", "label": "A 세럼 샘플만 받아 보기", "promotionType": "SAMPLE_CHOICE", "productId": "prd_serum_a" },
+      { "key": "C", "label": "세럼 대신 B 수분크림 샘플 받기", "promotionType": "SAMPLE_CHOICE", "productId": "prd_moist_b" },
+      { "key": "D", "label": "구매하지 않음" } ], "data_label": "SAMPLE" },
+
+    { "id": "vq_hold_01", "pool": "HOLDOUT", "prompt": "선크림 두 개를 함께 사면 15% 할인, 하나만 사면 정가라면?", "options": [
+      { "key": "A", "label": "두 개 사고 15% 할인", "promotionType": "BUNDLE_DISCOUNT" },
+      { "key": "B", "label": "하나만 정가로", "productId": "prd_sun_a" },
+      { "key": "C", "label": "샘플을 받아 보고 다음에 결정", "promotionType": "SAMPLE_CHOICE" },
+      { "key": "D", "label": "구매하지 않음" } ], "data_label": "SAMPLE" },
+    { "id": "vq_hold_02", "pool": "HOLDOUT", "prompt": "무료 배송까지 금액이 조금 모자란다면?", "options": [
+      { "key": "A", "label": "A 수분크림을 더 담아 금액 맞추기", "productId": "prd_moist_a" },
+      { "key": "B", "label": "배송비를 내고 선크림만 사기", "productId": "prd_sun_a" },
+      { "key": "C", "label": "E 선크림 1+1로 금액 맞추기", "promotionType": "ONE_PLUS_ONE", "productId": "prd_sun_e" },
+      { "key": "D", "label": "구매하지 않음" } ], "data_label": "SAMPLE" },
+    { "id": "vq_hold_03", "pool": "HOLDOUT", "prompt": "B 선크림을 처음 산다면 어떤 조건을 고르겠어요?", "options": [
+      { "key": "A", "label": "B 선크림 20% 할인", "promotionType": "DISCOUNT", "productId": "prd_sun_b" },
+      { "key": "B", "label": "B 선크림과 A 진정 트리트먼트 샘플", "promotionType": "SAMPLE_CHOICE", "productId": "prd_sun_b" },
+      { "key": "C", "label": "B 선크림 1+1", "promotionType": "ONE_PLUS_ONE", "productId": "prd_sun_b" },
+      { "key": "D", "label": "구매하지 않음" } ], "data_label": "SAMPLE" },
+    { "id": "vq_hold_04", "pool": "HOLDOUT", "prompt": "운동할 때 바를 선크림을 하나 고른다면?", "options": [
+      { "key": "A", "label": "C 선크림 10% 할인", "promotionType": "DISCOUNT", "productId": "prd_sun_c" },
+      { "key": "B", "label": "C 선크림과 미니 타월 증정", "promotionType": "GIFT", "productId": "prd_sun_c" },
+      { "key": "C", "label": "E 선크림 1+1", "promotionType": "ONE_PLUS_ONE", "productId": "prd_sun_e" },
+      { "key": "D", "label": "구매하지 않음" } ], "data_label": "SAMPLE" },
+    { "id": "vq_hold_05", "pool": "HOLDOUT", "prompt": "아이크림을 새로 들인다면 어떤 방식이 좋아요?", "options": [
+      { "key": "A", "label": "A 아이크림 25% 할인", "promotionType": "DISCOUNT", "productId": "prd_eye_a" },
+      { "key": "B", "label": "A 아이크림과 C 선크림 묶음 할인", "promotionType": "BUNDLE_DISCOUNT", "productId": "prd_eye_a" },
+      { "key": "C", "label": "A 아이크림 사용감 체험 샘플 두 개", "promotionType": "SAMPLE_CHOICE", "productId": "prd_eye_a" },
+      { "key": "D", "label": "구매하지 않음" } ], "data_label": "SAMPLE" },
+    { "id": "vq_hold_06", "pool": "HOLDOUT", "prompt": "한정판 캐릭터 케이스 트리트먼트과 할인 트리트먼트 중이라면?", "options": [
+      { "key": "A", "label": "캐릭터 케이스 A 진정 트리트먼트 정가", "promotionType": "COLLAB_GIFT", "productId": "prd_treatment_a" },
+      { "key": "B", "label": "A 진정 트리트먼트 20% 할인", "promotionType": "DISCOUNT", "productId": "prd_treatment_a" },
+      { "key": "C", "label": "A 진정 트리트먼트 본품과 리필 1+1", "promotionType": "ONE_PLUS_ONE", "productId": "prd_treatment_a" },
+      { "key": "D", "label": "구매하지 않음" } ], "data_label": "SAMPLE" },
+    { "id": "vq_hold_07", "pool": "HOLDOUT", "prompt": "진한 수분크림을 처음 써 본다면?", "options": [
+      { "key": "A", "label": "B 수분크림 60mL 정가", "productId": "prd_moist_b" },
+      { "key": "B", "label": "B 수분크림 샘플 세 개", "promotionType": "SAMPLE_CHOICE", "productId": "prd_moist_b" },
+      { "key": "C", "label": "A 수분크림 1+1", "promotionType": "ONE_PLUS_ONE", "productId": "prd_moist_a" },
+      { "key": "D", "label": "구매하지 않음" } ], "data_label": "SAMPLE" },
+    { "id": "vq_hold_08", "pool": "HOLDOUT", "prompt": "친구 생일 선물로 선크림을 산다면?", "options": [
+      { "key": "A", "label": "D 선크림과 캐릭터 파우치", "promotionType": "COLLAB_GIFT", "productId": "prd_sun_d" },
+      { "key": "B", "label": "선크림 수분크림 기획 세트", "promotionType": "BUNDLE_DISCOUNT", "productId": "prd_set_sun_moist" },
+      { "key": "C", "label": "E 선크림 1+1을 사서 하나씩 나누기", "promotionType": "ONE_PLUS_ONE", "productId": "prd_sun_e" },
+      { "key": "D", "label": "구매하지 않음" } ], "data_label": "SAMPLE" }
+  ]
+}

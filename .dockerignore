@@ -1,0 +1,16 @@
+.git
+.github
+.claude
+k8s
+**/__pycache__
+*.md
+**/node_modules
+web/*/dist
+app/static
+eval/results
+docs/*
+!docs/CMO 백엔드 API 명세서.json
+tests
+app/seed/kaggle_review_text.local.json
+app/seed/kaggle_review_text.local.csv.gz
+app/seed/.kaggle_review_text.local.csv.gz.*

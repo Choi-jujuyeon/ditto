@@ -1,0 +1,48 @@
+{
+  "accounts": [
+    {
+      "id": "usr_consumer_a", "email": "consumer.a@example.test", "role": "USER",
+      "display_name": "소비자 A", "alias": "D-0001", "locale": "ko", "country": "US",
+      "first_time_categories": ["SUNSCREEN"], "is_demo": true, "data_label": "SAMPLE",
+      "consents": { "personalization": true, "marketing": true, "experiment": true },
+      "twin": { "id": "twn_consumer_a", "status": "DRAFT", "summary": "건성 피부, 가벼운 제형 선호, 매일 겹쳐 바름. 향료는 피한다. 선크림은 처음 산다.", "version": 1 },
+      "twin_criteria": [
+        { "id": "crt_a_skin_type", "key": "skin_type", "value": "dry", "condition": null, "required": false, "weight": 1.0, "origin": "USER_STATED", "confirmed": true, "source_utterance": null, "active": true, "superseded_by": null },
+        { "id": "crt_a_texture", "key": "texture", "value": "light", "condition": null, "required": false, "weight": 1.0, "origin": "USER_STATED", "confirmed": true, "source_utterance": null, "active": true, "superseded_by": null },
+        { "id": "crt_a_layering", "key": "layering_frequency", "value": "daily", "condition": null, "required": false, "weight": 1.0, "origin": "USER_STATED", "confirmed": true, "source_utterance": null, "active": true, "superseded_by": null },
+        { "id": "crt_a_avoid_fragrance", "key": "avoid_ingredient", "value": "Fragrance", "condition": null, "required": true, "weight": 1.0, "origin": "USER_STATED", "confirmed": true, "source_utterance": null, "active": true, "superseded_by": null },
+        { "id": "crt_a_owned", "key": "owned_category", "value": ["MOISTURIZER", "TREATMENT"], "condition": null, "required": false, "weight": 1.0, "origin": "USER_STATED", "confirmed": true, "source_utterance": null, "active": true, "superseded_by": null },
+        { "id": "crt_a_benefit_pref", "key": "benefit_pref", "value": "BUNDLE_DISCOUNT", "condition": null, "required": false, "weight": 1.0, "origin": "AI_INFERRED", "confirmed": false, "source_utterance": null, "active": true, "superseded_by": null }
+      ],
+      "routine_items": [
+        { "id": "rtn_a_toner", "product_id": null, "custom_name": "쓰던 토너", "category": "TONER", "slot": "BOTH", "step_order": 1, "status": "IN_USE", "note": null },
+        { "id": "rtn_a_moist", "product_id": "prd_moist_a", "custom_name": null, "category": "MOISTURIZER", "slot": "BOTH", "step_order": 2, "status": "IN_USE", "note": null },
+        { "id": "rtn_a_treatment", "product_id": "prd_treatment_a", "custom_name": null, "category": "TREATMENT", "slot": "AM", "step_order": 4, "status": "IN_USE", "note": "매일 아침" }
+      ]
+    },
+    {
+      "id": "usr_consumer_b", "email": "consumer.b@example.test", "role": "USER",
+      "display_name": "소비자 B", "alias": "D-0002", "locale": "ko", "country": "US",
+      "first_time_categories": [], "is_demo": true, "data_label": "SAMPLE",
+      "consents": { "personalization": true, "marketing": true, "experiment": true },
+      "twin": { "id": "twn_consumer_b", "status": "DRAFT", "summary": "지성 피부, 촉촉한 제형 선호, 겹쳐 바르는 일은 드물다.", "version": 1 },
+      "twin_criteria": [
+        { "id": "crt_b_skin_type", "key": "skin_type", "value": "oily", "condition": null, "required": false, "weight": 1.0, "origin": "USER_STATED", "confirmed": true, "source_utterance": null, "active": true, "superseded_by": null },
+        { "id": "crt_b_texture", "key": "texture", "value": "moist", "condition": null, "required": false, "weight": 1.0, "origin": "USER_STATED", "confirmed": true, "source_utterance": null, "active": true, "superseded_by": null },
+        { "id": "crt_b_layering", "key": "layering_frequency", "value": "rarely", "condition": null, "required": false, "weight": 1.0, "origin": "USER_STATED", "confirmed": true, "source_utterance": null, "active": true, "superseded_by": null }
+      ],
+      "routine_items": [
+        { "id": "rtn_b_cleanser", "product_id": null, "custom_name": "젤 클렌저", "category": "CLEANSER", "slot": "PM", "step_order": 1, "status": "IN_USE", "note": null },
+        { "id": "rtn_b_toner", "product_id": null, "custom_name": "닦토 패드", "category": "TONER", "slot": "AM", "step_order": 1, "status": "IN_USE", "note": null },
+        { "id": "rtn_b_moist", "product_id": null, "custom_name": "수분 젤", "category": "MOISTURIZER", "slot": "BOTH", "step_order": 2, "status": "IN_USE", "note": null }
+      ]
+    },
+    {
+      "id": "usr_admin", "email": "admin@example.test", "role": "ADMIN",
+      "display_name": "관리자", "alias": "D-0003", "locale": "ko", "country": "US",
+      "first_time_categories": [], "is_demo": true, "data_label": "SAMPLE",
+      "consents": { "personalization": false, "marketing": false, "experiment": false },
+      "twin": null, "twin_criteria": [], "routine_items": []
+    }
+  ]
+}

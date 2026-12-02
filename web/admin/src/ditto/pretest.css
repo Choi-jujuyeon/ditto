@@ -1,0 +1,103 @@
+.pt-page {
+  --pt-ink: #14194d;
+  --pt-muted: #515671;
+  --pt-accent: #5946c7;
+  --pt-line: #dfe2ee;
+  min-height: 100vh;
+  background: #fafaff;
+  color: var(--pt-ink);
+  font-family: 'Gmarket Sans', 'DM Sans', 'Malgun Gothic', system-ui, sans-serif;
+  font-size: 20px;
+  line-height: 1.45;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.pt-page *, .pt-page *::before, .pt-page *::after { box-sizing: border-box; }
+.pt-page :is(button, input, textarea, select) { font: inherit; }
+.pt-page :focus-visible { outline: 3px solid var(--pt-accent); outline-offset: 3px; }
+.pt-header { background: white; border-bottom: 1px solid var(--pt-line); }
+.pt-header-inner {
+  max-width: 1560px; margin: auto; padding: 12px clamp(16px, 3vw, 52px);
+  display: flex; align-items: center; flex-wrap: wrap; gap: 10px 24px;
+}
+.pt-brand, .pt-brand a, .pt-header nav, .pt-actions, .pt-inline {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px;
+}
+.pt-header a { color: var(--pt-ink); text-decoration: none; }
+.pt-brand a { font: 28px 'Caprasimo', serif; gap: 6px; }
+.pt-brand > span { border-radius: 12px; background: var(--pt-ink); color: white; padding: 2px 9px; font-size: 17px; }
+.pt-header nav { gap: 2px; }
+.pt-header nav a, .pt-account { border-radius: 30px; padding: 7px 14px; }
+.pt-header nav a[aria-current] { background: #e1f0ff; }
+.pt-account { border: 0; margin-left: auto; background: #f1f2f7; color: var(--pt-ink); cursor: pointer; }
+.pt-main { width: min(100% - 44px, 1120px); margin: 0 auto; padding: 24px 0 56px; }
+.pt-steps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.pt-steps li { color: var(--pt-muted); font-size: 17px; }
+.pt-steps li::before { content: ''; display: block; border-radius: 6px; height: 6px; margin-bottom: 5px; background: #e2e4f0; }
+.pt-steps li[data-done=true]::before { background: var(--pt-ink); }
+.pt-steps li[aria-current]::before { background: #7a6cff; }
+.pt-steps li[aria-current] { color: var(--pt-accent); font-weight: 700; }
+.pt-intro { margin: clamp(26px, 4vw, 54px) 0 24px; }
+.pt-page h1, .pt-page h2, .pt-page h3, .pt-page p, .pt-page dl, .pt-page dd { margin: 0; }
+.pt-page h1 { font-size: clamp(33px, 4vw, 54px); line-height: 1.18; }
+.pt-page h2 { font-size: clamp(25px, 2.7vw, 34px); }
+.pt-page h3 { font-size: 23px; }
+.pt-page .pt-kicker { color: var(--pt-accent); font-size: 20px; margin-bottom: 5px; }
+.pt-page .pt-desc { margin-top: 8px; color: var(--pt-muted); }
+.pt-card {
+  margin: 16px 0; padding: clamp(16px, 2.4vw, 30px);
+  border: 1px solid var(--pt-line); background: white; border-radius: 22px;
+}
+.pt-card > * + *, .pt-stack > * + * { margin-top: 12px; }
+.pt-card > :is(p, dl) + :is(p, dl), .pt-card > h2 + :is(p, dl), .pt-card > h3 + :is(p, dl) { margin-top: 8px; }
+.pt-grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+.pt-grid > .pt-card { margin: 0; }
+.pt-stats { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 136px), 1fr)); }
+.pt-stat { background: #f5f5fc; border-radius: 16px; padding: 12px 16px; }
+.pt-stat:first-child { background: #eae7ff; }
+.pt-stat dt, .pt-fields dt, .pt-muted { color: var(--pt-muted); }
+.pt-page .pt-stat dd { font-size: 28px; font-weight: 700; margin-top: 3px; }
+.pt-chip { display: inline-block; border-radius: 16px; background: #eeeafd; color: #443590; padding: 2px 10px; font-size: 17px; }
+.pt-chip[data-tone=positive] { background: #dcf4e6; color: #205b42; }
+.pt-chip[data-tone=negative], .pt-chip[data-tone=abstained] { background: #fff0db; color: #805117; }
+.pt-fields { display: grid; gap: 7px; }
+.pt-fields > div { display: grid; grid-template-columns: minmax(80px, 7em) minmax(0, 1fr); gap: 8px; }
+.pt-twin { border: 1px solid var(--pt-line); border-radius: 16px; padding: 15px; }
+.pt-twin > .pt-inline { margin-bottom: 10px; }
+/* Twin 응답 카드: 이름표를 답 위 줄에 두어 답이 카드 폭을 다 쓰게 한다(영어 이름표가 길어도 답이 눌리지 않게) */
+.pt-twin .pt-fields > div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.pt-twin h3 { margin-right: auto; }
+.pt-detail { border-top: 1px solid var(--pt-line); padding: 12px 0 2px; }
+.pt-detail > summary { cursor: pointer; color: var(--pt-accent); }
+.pt-detail[open] > summary { margin-bottom: 10px; }
+.pt-note { padding: 12px 16px; border-radius: 12px; background: #f1f4fc; }
+.pt-error { padding: 12px 16px; border-radius: 12px; background: #fff1ec; color: #7a2814; }
+.pt-actions { margin-top: 20px; }
+.pt-primary, .pt-secondary {
+  display: inline-flex; align-items: center; justify-content: center; text-decoration: none;
+  border-radius: 28px; padding: 8px 20px; min-height: 44px; cursor: pointer; text-align: center;
+}
+.pt-primary { border: 1px solid var(--pt-ink); background: var(--pt-ink); color: white; }
+.pt-secondary { border: 1px solid var(--pt-line); background: white; color: var(--pt-ink); }
+.pt-page button:disabled { opacity: .55; cursor: default; }
+.pt-page ul:not([class]), .pt-page ol:not([class]) { padding-left: 1.3em; margin-bottom: 0; }
+.pt-findings { list-style: none; padding: 0; margin-bottom: 0; }
+.pt-findings li + li, .pt-option + .pt-option { border-top: 1px solid var(--pt-line); padding-top: 10px; margin-top: 10px; }
+.pt-evidence { font-size: 17px; color: var(--pt-muted); }
+.pt-page textarea { display: block; width: 100%; padding: 8px; border: 1px solid #babdd0; border-radius: 10px; }
+.pt-option { display: flex; align-items: baseline; gap: 10px; }
+.pt-option input { accent-color: var(--pt-accent); }
+.pt-table { width: 100%; border-collapse: collapse; text-align: left; }
+.pt-table :is(td, th) { padding: 6px 8px; border-bottom: 1px solid var(--pt-line); }
+@media (max-width: 680px) {
+  .pt-main { width: calc(100% - 28px); }
+  .pt-header-inner { gap: 8px; }
+  .pt-header nav { order: 3; flex-basis: 100%; }
+  .pt-header nav a { font-size: 17px; padding: 5px 8px; }
+  .pt-steps { gap: 6px; }
+  .pt-steps li { font-size: 15px; }
+  .pt-steps li span { display: block; }
+  .pt-fields > div { grid-template-columns: 80px minmax(0, 1fr); }
+  .pt-page { font-size: 18px; }
+}
+.pt-revision-dialog::backdrop { background: rgba(20, 25, 77, .35); }

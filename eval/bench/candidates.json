@@ -1,0 +1,61 @@
+{
+  "note": "모델 ID와 주소는 추정이다. Google 은 GMS의 OpenAI 호환 경로 인증이 통하지 않아 돌리지 않는다(via unsupported, 목록 조회만). node tools/bench-models.mjs --probe 로 거르고 고친다. 주소는 providers 한 곳에서 바꾼다(후보에 baseUrl 을 적으면 그 후보만 바뀐다). 키는 적지 않는다.",
+  "providers": {
+    "openai": {
+      "baseUrl": "https://gms.ssafy.io/gmsapi/api.openai.com/v1",
+      "modelsUrl": "https://gms.ssafy.io/gmsapi/api.openai.com/v1/models",
+      "appPath": "그대로"
+    },
+    "anthropic": {
+      "baseUrl": "https://gms.ssafy.io/gmsapi/api.anthropic.com/v1/",
+      "modelsUrl": "https://gms.ssafy.io/gmsapi/api.anthropic.com/v1/models",
+      "keyHeader": "x-api-key",
+      "appPath": "머리말 설정 필요"
+    },
+    "google": {
+      "via": "unsupported",
+      "modelsUrl": "https://gms.ssafy.io/gmsapi/generativelanguage.googleapis.com/v1beta/models",
+      "appPath": "앱의 호출 경로로 부를 수 없음"
+    }
+  },
+  "candidates": [
+    { "label": "gpt-6-astra", "provider": "openai", "model": "gpt-6-astra", "credits": 100 },
+    { "label": "gpt-6.1-sol", "provider": "openai", "model": "gpt-6.1-sol", "credits": 20 },
+    { "label": "gpt-6-sol", "provider": "openai", "model": "gpt-6-sol", "credits": 20 },
+    { "label": "gpt-6-luna", "provider": "openai", "model": "gpt-6-luna", "credits": 1 },
+    { "label": "gpt-5.6-sol", "provider": "openai", "model": "gpt-5.6-sol", "credits": 40 },
+    { "label": "gpt-5.6-terra", "provider": "openai", "model": "gpt-5.6-terra", "credits": 25 },
+    { "label": "gpt-5.6-luna", "provider": "openai", "model": "gpt-5.6-luna", "credits": 3 },
+    { "label": "gpt-5.5", "provider": "openai", "model": "gpt-5.5", "credits": 90 },
+    { "label": "gpt-5.4", "provider": "openai", "model": "gpt-5.4", "credits": 45 },
+    { "label": "gpt-5.4-mini", "provider": "openai", "model": "gpt-5.4-mini", "credits": 14 },
+    { "label": "gpt-5.4-nano", "provider": "openai", "model": "gpt-5.4-nano", "credits": 4 },
+    { "label": "gpt-5.2", "provider": "openai", "model": "gpt-5.2", "credits": 20 },
+    { "label": "gpt-5.1", "provider": "openai", "model": "gpt-5.1", "credits": 20 },
+    { "label": "gpt-5", "provider": "openai", "model": "gpt-5", "credits": 20 },
+    { "label": "gpt-5-mini", "provider": "openai", "model": "gpt-5-mini", "credits": 5 },
+    { "label": "gpt-5-nano", "provider": "openai", "model": "gpt-5-nano", "credits": 1 },
+    { "label": "gpt-4.1", "provider": "openai", "model": "gpt-4.1", "credits": 16 },
+    { "label": "gpt-4.1-mini", "provider": "openai", "model": "gpt-4.1-mini", "credits": 4 },
+    { "label": "gpt-4o", "provider": "openai", "model": "gpt-4o", "credits": 20 },
+    { "label": "gpt-4o-mini", "provider": "openai", "model": "gpt-4o-mini", "credits": 2 },
+    { "label": "claude-fable-5-1", "provider": "anthropic", "model": "claude-fable-5-1", "credits": 100, "keyHeader": "x-api-key" },
+    { "label": "claude-fable-5", "provider": "anthropic", "model": "claude-fable-5", "credits": 100, "keyHeader": "x-api-key" },
+    { "label": "claude-opus-5-5", "provider": "anthropic", "model": "claude-opus-5-5", "credits": 40, "keyHeader": "x-api-key" },
+    { "label": "claude-opus-5", "provider": "anthropic", "model": "claude-opus-5", "credits": 50, "keyHeader": "x-api-key" },
+    { "label": "claude-sonnet-5-5", "provider": "anthropic", "model": "claude-sonnet-5-5", "credits": 40, "keyHeader": "x-api-key" },
+    { "label": "claude-sonnet-5", "provider": "anthropic", "model": "claude-sonnet-5", "credits": 40, "keyHeader": "x-api-key" },
+    { "label": "claude-sonnet-4-6", "provider": "anthropic", "model": "claude-sonnet-4-6", "credits": 30, "keyHeader": "x-api-key" },
+    { "label": "claude-haiku-5-5", "provider": "anthropic", "model": "claude-haiku-5-5", "credits": 1, "keyHeader": "x-api-key" },
+    { "label": "claude-haiku-4-5-20251001", "provider": "anthropic", "model": "claude-haiku-4-5-20251001", "credits": 10, "keyHeader": "x-api-key" },
+    { "label": "gemini-3.8-flash", "provider": "google", "model": "gemini-3.8-flash", "credits": 20, "via": "unsupported" },
+    { "label": "gemini-3.7-flash", "provider": "google", "model": "gemini-3.7-flash", "credits": 20, "via": "unsupported" },
+    { "label": "gemini-3.6-flash", "provider": "google", "model": "gemini-3.6-flash", "credits": 20, "via": "unsupported" },
+    { "label": "gemini-3.5-flash", "provider": "google", "model": "gemini-3.5-flash", "credits": 18, "via": "unsupported" },
+    { "label": "gemini-3.5-flash-lite", "provider": "google", "model": "gemini-3.5-flash-lite", "credits": 5, "via": "unsupported" },
+    { "label": "gemini-3.1-flash-lite", "provider": "google", "model": "gemini-3.1-flash-lite", "credits": 4, "via": "unsupported" },
+    { "label": "gemini-2.5-pro", "provider": "google", "model": "gemini-2.5-pro", "credits": 30, "via": "unsupported" },
+    { "label": "gemini-2.5-flash", "provider": "google", "model": "gemini-2.5-flash", "credits": 30, "via": "unsupported" },
+    { "label": "gemini-2.5-flash-lite", "provider": "google", "model": "gemini-2.5-flash-lite", "credits": 1, "via": "unsupported" }
+  ]
+}

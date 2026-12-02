@@ -1,0 +1,52 @@
+{"text": "건성인데 이 선크림이 제 피부에 맞을지 모르겠어요", "lang": "ko", "expected": "FIT_ANXIETY", "trap": false, "reviewed": false}
+{"text": "예산을 조금 넘어서 다음 달에 살게요", "lang": "ko", "expected": "PRICE", "trap": false, "reviewed": false}
+{"text": "선크림 하나만 사면 무료 배송이 안 돼요", "lang": "ko", "expected": "MIN_ORDER_SHIPPING", "trap": false, "reviewed": false}
+{"text": "쓰던 선크림이 아직 반 통 남았어요", "lang": "ko", "expected": "ALREADY_OWNED", "trap": false, "reviewed": false}
+{"text": "트리트먼트 위에 바르면 밀릴까 봐 망설여져요", "lang": "ko", "expected": "COMBO_CONCERN", "trap": false, "reviewed": false}
+{"text": "처음 써 보는 건데 100ml는 너무 많아요", "lang": "ko", "expected": "SIZE", "trap": false, "reviewed": false}
+{"text": "같은 돈이면 아마존에서 더 싸게 살 수 있어요", "lang": "ko", "expected": "PRICE", "trap": false, "reviewed": false}
+{"text": "향이 강하다는 후기가 있어서 제 취향일지 모르겠어요", "lang": "ko", "expected": "FIT_ANXIETY", "trap": false, "reviewed": false}
+{"text": "지금 쓰는 세럼이랑 같이 쓰면 들뜰 것 같아요", "lang": "ko", "expected": "COMBO_CONCERN", "trap": false, "reviewed": false}
+{"text": "선물 받은 선크림이 서랍에 두 개나 있어요", "lang": "ko", "expected": "ALREADY_OWNED", "trap": false, "reviewed": false}
+{"text": "이번 주에는 그냥 구경만 하려고요", "lang": "ko", "expected": "OTHER", "trap": false, "reviewed": false}
+{"text": "가격은 괜찮은데 안 맞을까 봐요", "lang": "ko", "expected": "FIT_ANXIETY", "trap": true, "reviewed": false}
+{"text": "할인은 마음에 드는데 제 피부에 자극이 될까 걱정돼요", "lang": "ko", "expected": "FIT_ANXIETY", "trap": true, "reviewed": false}
+{"text": "배송은 빠르다던데 트리트먼트 위에서 밀릴까 봐요", "lang": "ko", "expected": "COMBO_CONCERN", "trap": true, "reviewed": false}
+{"text": "집에서 쓰는 수분크림 위에 바르면 밀릴 것 같아요", "lang": "ko", "expected": "COMBO_CONCERN", "trap": true, "reviewed": false}
+{"text": "피부 타입은 상관없다는데 용량이 너무 커요", "lang": "ko", "expected": "SIZE", "trap": true, "reviewed": false}
+{"text": "세일 기간이라 사고 싶은데 아직 쓰던 게 남아 있어요", "lang": "ko", "expected": "ALREADY_OWNED", "trap": true, "reviewed": false}
+{"text": "가격 차이는 별로 없고, 무료 배송 기준을 못 채워서 미뤘어요", "lang": "ko", "expected": "MIN_ORDER_SHIPPING", "trap": true, "reviewed": false}
+{"text": "미니 사이즈가 있으면 좋겠지만, 사실은 제 피부에 맞을지가 제일 걱정이에요", "lang": "ko", "expected": "FIT_ANXIETY", "trap": true, "reviewed": false}
+{"text": "쓰던 게 다 떨어져서 사긴 해야 하는데 지금은 너무 비싸요", "lang": "ko", "expected": "PRICE", "trap": false, "reviewed": false}
+{"text": "트러블 걱정은 없는데 같이 쓰는 세럼이랑 잘 맞을지 궁금해요", "lang": "ko", "expected": "COMBO_CONCERN", "trap": true, "reviewed": false}
+{"text": "배송비가 붙어서 장바구니에 넣어만 뒀어요", "lang": "ko", "expected": "MIN_ORDER_SHIPPING", "trap": false, "reviewed": false}
+{"text": "용량은 딱 좋은데 가격이 부담돼요", "lang": "ko", "expected": "PRICE", "trap": true, "reviewed": false}
+{"text": "자극 없다는 후기가 많아서 믿음은 가는데, 이 가격이면 다른 데서 사는 게 나아요", "lang": "ko", "expected": "PRICE", "trap": true, "reviewed": false}
+{"text": "피부에 잘 맞는 선크림을 이미 쓰고 있어요", "lang": "ko", "expected": "ALREADY_OWNED", "trap": true, "reviewed": false}
+{"text": "가격은 착한데 저한테는 양이 너무 많아요", "lang": "ko", "expected": "SIZE", "trap": true, "reviewed": false}
+{"text": "Not sure this will work for my dry skin", "lang": "en", "expected": "FIT_ANXIETY", "trap": false, "reviewed": false}
+{"text": "It's over my budget this month", "lang": "en", "expected": "PRICE", "trap": false, "reviewed": false}
+{"text": "One sunscreen alone doesn't get me to free shipping", "lang": "en", "expected": "MIN_ORDER_SHIPPING", "trap": false, "reviewed": false}
+{"text": "I still have half a bottle of my old sunscreen", "lang": "en", "expected": "ALREADY_OWNED", "trap": false, "reviewed": false}
+{"text": "I'm worried it will pill over my moisturizer", "lang": "en", "expected": "COMBO_CONCERN", "trap": false, "reviewed": false}
+{"text": "It's a big tube for something I've never tried", "lang": "en", "expected": "SIZE", "trap": false, "reviewed": false}
+{"text": "I can get it for less at Target", "lang": "en", "expected": "PRICE", "trap": false, "reviewed": false}
+{"text": "Just browsing today", "lang": "en", "expected": "OTHER", "trap": false, "reviewed": false}
+{"text": "The reviews say it smells strong and I'm not sure I'd like it", "lang": "en", "expected": "FIT_ANXIETY", "trap": false, "reviewed": false}
+{"text": "I got two sunscreens as gifts last month", "lang": "en", "expected": "ALREADY_OWNED", "trap": false, "reviewed": false}
+{"text": "I layer three products every morning and need to know how it sits on top of them", "lang": "en", "expected": "COMBO_CONCERN", "trap": false, "reviewed": false}
+{"text": "The price is fine, I'm just worried it won't suit my skin", "lang": "en", "expected": "FIT_ANXIETY", "trap": true, "reviewed": false}
+{"text": "Love the sale, but I'm scared it'll break me out", "lang": "en", "expected": "FIT_ANXIETY", "trap": true, "reviewed": false}
+{"text": "Shipping is quick, but will it pill over my serum?", "lang": "en", "expected": "COMBO_CONCERN", "trap": true, "reviewed": false}
+{"text": "Great price, but I already have two unopened sunscreens", "lang": "en", "expected": "ALREADY_OWNED", "trap": true, "reviewed": false}
+{"text": "The price is okay, but I'd have to add more items to hit the minimum for free shipping", "lang": "en", "expected": "MIN_ORDER_SHIPPING", "trap": true, "reviewed": false}
+{"text": "A mini size would be nice, but my real worry is whether it irritates my sensitive skin", "lang": "en", "expected": "FIT_ANXIETY", "trap": true, "reviewed": false}
+{"text": "I'm not sure I need 100 ml of something I've never tried", "lang": "en", "expected": "SIZE", "trap": true, "reviewed": false}
+{"text": "My skin is fine with most sunscreens; this bottle is just too big", "lang": "en", "expected": "SIZE", "trap": true, "reviewed": false}
+{"text": "I already know it works for me, it's just too expensive right now", "lang": "en", "expected": "PRICE", "trap": true, "reviewed": false}
+{"text": "Not worried about breakouts, just about layering it over my treatment", "lang": "en", "expected": "COMBO_CONCERN", "trap": true, "reviewed": false}
+{"text": "Shipping costs more than the sunscreen itself", "lang": "en", "expected": "MIN_ORDER_SHIPPING", "trap": true, "reviewed": false}
+{"text": "I'll wait until I'm back from my trip", "lang": "en", "expected": "OTHER", "trap": false, "reviewed": false}
+{"text": "I have sensitive skin and new sunscreens often sting", "lang": "en", "expected": "FIT_ANXIETY", "trap": false, "reviewed": false}
+{"text": "No complaints about the price, I simply have enough sunscreen at home", "lang": "en", "expected": "ALREADY_OWNED", "trap": true, "reviewed": false}
+{"text": "Is there a travel size? I'd rather test a small one first", "lang": "en", "expected": "SIZE", "trap": false, "reviewed": false}

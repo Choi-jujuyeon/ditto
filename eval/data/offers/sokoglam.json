@@ -1,0 +1,11 @@
+{
+  "retailer": "Soko Glam",
+  "fictional": false,
+  "note": "sokoglam.txt(M5)는 시드 competitors.json 의 Soko Glam 인용 세 문장이다. 정답은 같은 시드의 확인된 조건(off_sokoglam_welcome, off_sokoglam_gift, off_sokoglam_shipping)을 옮겼다. 해외 주문 기준($75)은 미국 온라인몰 비교 대상이 아니라서 시드처럼 넣지 않았다. 사람이 확인해야 한다. 비교는 숫자 필드만 한다(offerType은 참고용).",
+  "reviewed": false,
+  "expected": [
+    { "offerType": "NEW_CUSTOMER", "discountUsd": 20, "minOrderUsd": 50 },
+    { "offerType": "GIFT", "minOrderUsd": 80 },
+    { "offerType": "SHIPPING", "freeShippingThresholdUsd": 50 }
+  ]
+}

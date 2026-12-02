@@ -1,0 +1,13 @@
+@import "@shared/ditto/legacy.css";
+/* 디자인(Ditto)에 없는 예전 화면의 틀. 디자인 화면은 화면마다 style 을 갖고 있어서 여기 규칙이 닿지 않게 .app 안으로 묶는다. */
+.app,
+.app *,
+.app *::before,
+.app *::after {
+  box-sizing: border-box;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+}

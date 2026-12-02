@@ -1,0 +1,34 @@
+{
+  "promotions": [
+    {
+      "id": "prm_sun_a_30", "product_id": "prd_sun_a", "type": "DISCOUNT", "label": "A 선크림 30% 할인",
+      "discount_pct": 30.00, "price_after_usd": 12.60, "min_order_usd": null, "gift_text": null,
+      "sample_options": null, "experiment_id": null, "active": true, "data_label": "SAMPLE"
+    },
+    {
+      "id": "prm_sun_d_pouch", "product_id": "prd_sun_d", "type": "COLLAB_GIFT", "label": "D 선크림 구매 시 캐릭터 파우치 증정",
+      "discount_pct": null, "price_after_usd": 22.00, "min_order_usd": null, "gift_text": "가상 캐릭터 '몽글 수달' 파우치",
+      "sample_options": null, "experiment_id": null, "active": true, "data_label": "SAMPLE"
+    },
+    {
+      "id": "prm_sun_e_1p1", "product_id": "prd_sun_e", "type": "ONE_PLUS_ONE", "label": "E 선크림 1+1",
+      "discount_pct": null, "price_after_usd": 14.00, "min_order_usd": null, "gift_text": null,
+      "sample_options": null, "experiment_id": null, "active": true, "data_label": "SAMPLE"
+    },
+    {
+      "id": "prm_set_sun_moist_15", "product_id": "prd_set_sun_moist", "type": "BUNDLE_DISCOUNT", "label": "선크림 수분크림 기획 세트 15% 할인",
+      "discount_pct": 15.00, "price_after_usd": 34.00, "min_order_usd": null, "gift_text": null,
+      "sample_options": null, "experiment_id": null, "active": true, "data_label": "SAMPLE"
+    },
+    {
+      "id": "prm_sun_c_gift", "product_id": "prd_sun_c", "type": "GIFT", "label": "C 선크림 구매 시 미니 클렌징폼 증정",
+      "discount_pct": null, "price_after_usd": 15.00, "min_order_usd": null, "gift_text": "미니 클렌징폼 20mL",
+      "sample_options": null, "experiment_id": null, "active": true, "data_label": "SAMPLE"
+    },
+    {
+      "id": "prm_treatment_a_20", "product_id": "prd_treatment_a", "type": "DISCOUNT", "label": "A 진정 트리트먼트 20% 할인",
+      "discount_pct": 20.00, "price_after_usd": 20.80, "min_order_usd": null, "gift_text": null,
+      "sample_options": null, "experiment_id": null, "active": true, "data_label": "SAMPLE"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+# 내 PC 전용 (db, api). 배포에는 쓰지 않는다. 기준: docs/02-기술-명세서.md 12절
+# 키를 이 파일이나 .env 에 적지 않는다. OPENAI_API_KEY 는 실행한 터미널의 값을 그대로 넘긴다.
+name: tt
+
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    environment: { POSTGRES_USER: tt, POSTGRES_PASSWORD: tt, POSTGRES_DB: tt }
+    ports: ["${TT_DB_PORT:-5433}:5432"]
+    volumes: ["tt-db:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U tt -d tt"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  api:
+    build: { context: ., dockerfile: docker/dev.Dockerfile }
+    working_dir: /repo
+    volumes: ["./:/repo"]
+    command: sh -c "cd app && uvicorn main:app --host 0.0.0.0 --port 8080 --reload"
+    environment:
+      DATABASE_URL: postgresql://tt:tt@db:5432/tt
+      LLM_MODE: ${LLM_MODE:-mock}
+      CMO_LLM_MODEL:                                                             # 신제품 설문 모델을 따로 지정할 때 사용
+      OPENAI_API_KEY:                                                           # 터미널의 값을 그대로 넘긴다. 파일에 적지 않는다
+      SEED_USER_PASSWORD:                                                       # 시드 계정(소비자)의 비밀번호. 터미널의 값을 넘긴다. 없으면 비밀번호 로그인이 막힌다
+      SEED_DEMO_PANEL: ${SEED_DEMO_PANEL:-false}                                # true 면 시연용 설문 패널(가짜 사용자 40명)을 넣는다
+      SEED_ADMIN_PASSWORD:                                                      # 시드 계정(관리자)의 비밀번호
+      OPENAI_BASE_URL:                                                          # OpenAI 호환 게이트웨이 주소. 터미널의 값을 그대로 넘긴다. 비면 기본 주소
+      OPENAI_KEY_HEADER:                                                        # 키를 이 이름의 머리말로도 보낸다(예: x-api-key). 터미널의 값을 그대로 넘긴다
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-4.1-2025-04-14}                              # 터미널에 값이 없으면 배포와 같은 모델
+      OPENAI_EMBEDDING_MODEL: ${OPENAI_EMBEDDING_MODEL:-text-embedding-3-small}
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID-1018520784051-3lbchchlda6lpmnijip3tno5nshnktnr.apps.googleusercontent.com}
+      APP_ENV: dev
+    ports: ["${TT_API_PORT:-8080}:8080"]
+    depends_on:
+      db: { condition: service_healthy }
+
+volumes:
+  tt-db:
