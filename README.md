@@ -291,12 +291,13 @@ Ditto는 이 미션을 **소비자와 브랜드 양쪽**에 적용했다.
 
 ### 8-1. 서비스 구성
 
+- **요청 경로** · `https://` 요청은 AWS NLB에서 TLS(`*.pre-skala.com` 인증서)가 해제되고, 클러스터의 ingress-nginx → Service `:80` → Pod `:8080`으로 들어온다. 그래서 Ingress에는 `tls:` 설정이 없다.
 - **컨테이너는 하나만 둔다.** API와 두 웹앱을 같은 컨테이너에서 제공한다. 관리자 앱은 다른 경로와 다른 빌드로 나누고, API 경로와 로그인 토큰도 따로 둔다.
 - **계산과 모델을 나눈다.** `api`는 요청을 받아 `services`(계산·집계·권한)와 `ai`(모델 호출)로 넘긴다. `ai`의 도구도 숫자는 `services`에서 받아 온다.
 
 ### 8-2. 배포 파이프라인
 
-- **GitOps로 배포한다.** Actions는 클러스터에 직접 손대지 않는다. 이미지를 ECR에 올리고 `k8s/deployment.yaml`의 이미지 태그만 커밋한다. 클러스터 안의 Argo CD가 그 커밋을 보고 반영한다. 그래서 배포 이력이 그대로 git 커밋으로 남는다.
+- **GitOps로 배포한다.** Actions는 클러스터에 직접 손대지 않는다. 이미지를 ECR에 올리고 `k8s/deployment.yaml`의 이미지 태그만 커밋한다. EKS 클러스터 안의 Argo CD가 저장소의 `k8s/`를 90초마다 읽어 와(pull) 반영한다. 클러스터를 밖에 열 필요가 없고, 배포 이력이 그대로 git 커밋으로 남는다.
 - **저장소에 키가 없다.** ECR push는 AWS 액세스 키 대신 GitHub OIDC로 받은 전용 Role로 한다. DB 접속 정보, OpenAI 키, JWT 비밀값은 클러스터의 Secret으로만 주입하고, 저장소에는 Secret의 이름만 있다.
 - **빌드할 필요 없는 push는 건너뛴다.** `*.md`, `docs/`, `hackathon/`, `k8s/`만 바꾼 push는 Actions를 돌리지 않는다. push가 겹치면 이전 실행을 멈추고 마지막 커밋만 배포한다.
 - **준비된 뒤에만 트래픽을 받는다.** `/healthz`는 프로세스 생존을, `/readyz`는 스키마 초기화와 실제 DB 조회 성공까지 확인한다. 후기 90만 건은 서버 시작을 막지 않게 백그라운드에서 적재한다.
@@ -317,7 +318,7 @@ Ditto는 이 미션을 **소비자와 브랜드 양쪽**에 적용했다.
 | Frontend | **React 19 · TypeScript 5.9 · Vite 8 · React Router · TanStack Query** | 두 앱이 같은 구성. npm 워크스페이스로 `web/shared`를 공유한다 |
 | FE 타입 | **openapi-typescript** | API와 화면의 필드 이름이 어긋나면 빌드가 깨진다 |
 | 다국어 | 한국어 · 영어 | 요청마다 `Accept-Language`로 표시 언어를 정한다 |
-| 배포 | **Docker · GitHub Actions · AWS ECR · Kubernetes · Argo CD** | 대회 제공 환경. 다단계 빌드(node → python), UID 10001 |
+| 배포 | **Docker · GitHub Actions · Amazon ECR · Amazon EKS · Argo CD · NLB + ingress-nginx** | 대회 제공 환경. 다단계 빌드(node → python), UID 10001 |
 | 테스트 | **pytest · httpx** · Node test runner | |
 
 ---
