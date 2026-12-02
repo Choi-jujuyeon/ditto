@@ -287,59 +287,14 @@ Ditto는 이 미션을 **소비자와 브랜드 양쪽**에 적용했다.
 
 ## 8. 아키텍처
 
-### 8-1. 서비스 구성
+<p align="center"><img src="docs/images/architecture.png" alt="Ditto 아키텍처" width="900"></p>
 
-```mermaid
-flowchart TB
-  subgraph Browser["브라우저"]
-    UA["/ 소비자 앱<br>React"]
-    AA["/admin/ 브랜드 앱<br>React · 별도 빌드"]
-  end
-  subgraph Container["FastAPI 컨테이너 1개"]
-    API["API<br>/api/v1 · /api/v1/admin · /api/v1/demo"]
-    SV["services<br>적합도 · 집계 · 권한 · 동의"]
-    AI["ai<br>모델 호출 · 에이전트 · 검증 장치 · 규칙 대체"]
-  end
-  UA --> API
-  AA --> API
-  API --> SV
-  API --> AI
-  AI --> SV
-  SV --> DB[("PostgreSQL 17<br>+ pgvector")]
-  AI --> OAI["OpenAI API"]
-```
+### 8-1. 서비스 구성
 
 - **컨테이너는 하나만 둔다.** API와 두 웹앱을 같은 컨테이너에서 제공한다. 관리자 앱은 다른 경로와 다른 빌드로 나누고, API 경로와 로그인 토큰도 따로 둔다.
 - **계산과 모델을 나눈다.** `api`는 요청을 받아 `services`(계산·집계·권한)와 `ai`(모델 호출)로 넘긴다. `ai`의 도구도 숫자는 `services`에서 받아 온다.
 
 ### 8-2. 배포 파이프라인
-
-```mermaid
-flowchart LR
-  Dev["develop → main 병합"] -->|"push"| A1
-
-  subgraph GHA["GitHub Actions · build-and-deploy"]
-    direction TB
-    A1["GitHub OIDC로<br>ECR push 전용 Role 받기"] --> A2["Docker Buildx 빌드<br>linux/amd64 · GHA 캐시"]
-    A2 --> A3["k8s/deployment.yaml<br>image 태그 갱신 커밋<br>deploy: app-SHA7 [skip ci]"]
-  end
-
-  A2 -->|"이미지 push<br>psh-22:app-SHA7"| ECR[("AWS ECR")]
-  A3 -->|"main에 커밋"| Repo["GitHub 저장소<br>k8s/"]
-
-  subgraph K8S["Kubernetes 클러스터 · namespace psh-22"]
-    direction TB
-    Argo["Argo CD"] -->|"동기화"| Dep["Deployment app<br>replicas 1 · UID 10001"]
-    Ing["Ingress · nginx"] --> Svc["Service<br>:80 → :8080"] --> Dep
-    Sec["Secret<br>DB · OpenAI · JWT"] -.->|"envFrom"| Dep
-  end
-
-  Repo -->|"1~2분 안에 반영"| Argo
-  ECR -->|"이미지 pull"| Dep
-  Dep --> DB[("PostgreSQL 17<br>+ pgvector")]
-  Dep --> OAI["OpenAI API"]
-  User["사용자 브라우저"] -->|"HTTPS"| Ing
-```
 
 - **GitOps로 배포한다.** Actions는 클러스터에 직접 손대지 않는다. 이미지를 ECR에 올리고 `k8s/deployment.yaml`의 이미지 태그만 커밋한다. 클러스터 안의 Argo CD가 그 커밋을 보고 반영한다. 그래서 배포 이력이 그대로 git 커밋으로 남는다.
 - **저장소에 키가 없다.** ECR push는 AWS 액세스 키 대신 GitHub OIDC로 받은 전용 Role로 한다. DB 접속 정보, OpenAI 키, JWT 비밀값은 클러스터의 Secret으로만 주입하고, 저장소에는 Secret의 이름만 있다.
