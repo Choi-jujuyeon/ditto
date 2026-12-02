@@ -24,7 +24,7 @@
 5. [기술적 도전](#5-기술적-도전)
 6. [AI 품질 평가와 테스트](#6-ai-품질-평가와-테스트)
 7. [데이터](#7-데이터)
-8. [시스템 구성](#8-시스템-구성)
+8. [아키텍처](#8-아키텍처)
 9. [기술 스택](#9-기술-스택)
 10. [시작하기](#10-시작하기)
 11. [프로젝트 구조](#11-프로젝트-구조)
@@ -285,7 +285,9 @@ Ditto는 이 미션을 **소비자와 브랜드 양쪽**에 적용했다.
 
 ---
 
-## 8. 시스템 구성
+## 8. 아키텍처
+
+### 8-1. 서비스 구성
 
 ```mermaid
 flowchart TB
@@ -308,7 +310,44 @@ flowchart TB
 ```
 
 - **컨테이너는 하나만 둔다.** API와 두 웹앱을 같은 컨테이너에서 제공한다. 관리자 앱은 다른 경로와 다른 빌드로 나누고, API 경로와 로그인 토큰도 따로 둔다.
-- **배포** · `main`에 push하면 GitHub Actions가 이미지를 빌드해 ECR에 올리고 `k8s/deployment.yaml`의 이미지 태그를 커밋한다. 클러스터의 Argo CD가 `k8s/`를 반영한다. AWS 키 없이 GitHub OIDC로 ECR에 push한다.
+- **계산과 모델을 나눈다.** `api`는 요청을 받아 `services`(계산·집계·권한)와 `ai`(모델 호출)로 넘긴다. `ai`의 도구도 숫자는 `services`에서 받아 온다.
+
+### 8-2. 배포 파이프라인
+
+```mermaid
+flowchart LR
+  Dev["develop → main 병합"] -->|"push"| A1
+
+  subgraph GHA["GitHub Actions · build-and-deploy"]
+    direction TB
+    A1["GitHub OIDC로<br>ECR push 전용 Role 받기"] --> A2["Docker Buildx 빌드<br>linux/amd64 · GHA 캐시"]
+    A2 --> A3["k8s/deployment.yaml<br>image 태그 갱신 커밋<br>deploy: app-SHA7 [skip ci]"]
+  end
+
+  A2 -->|"이미지 push<br>psh-22:app-SHA7"| ECR[("AWS ECR")]
+  A3 -->|"main에 커밋"| Repo["GitHub 저장소<br>k8s/"]
+
+  subgraph K8S["Kubernetes 클러스터 · namespace psh-22"]
+    direction TB
+    Argo["Argo CD"] -->|"동기화"| Dep["Deployment app<br>replicas 1 · UID 10001"]
+    Ing["Ingress · nginx"] --> Svc["Service<br>:80 → :8080"] --> Dep
+    Sec["Secret<br>DB · OpenAI · JWT"] -.->|"envFrom"| Dep
+  end
+
+  Repo -->|"1~2분 안에 반영"| Argo
+  ECR -->|"이미지 pull"| Dep
+  Dep --> DB[("PostgreSQL 17<br>+ pgvector")]
+  Dep --> OAI["OpenAI API"]
+  User["사용자 브라우저"] -->|"HTTPS"| Ing
+```
+
+- **GitOps로 배포한다.** Actions는 클러스터에 직접 손대지 않는다. 이미지를 ECR에 올리고 `k8s/deployment.yaml`의 이미지 태그만 커밋한다. 클러스터 안의 Argo CD가 그 커밋을 보고 반영한다. 그래서 배포 이력이 그대로 git 커밋으로 남는다.
+- **저장소에 키가 없다.** ECR push는 AWS 액세스 키 대신 GitHub OIDC로 받은 전용 Role로 한다. DB 접속 정보, OpenAI 키, JWT 비밀값은 클러스터의 Secret으로만 주입하고, 저장소에는 Secret의 이름만 있다.
+- **빌드할 필요 없는 push는 건너뛴다.** `*.md`, `docs/`, `hackathon/`, `k8s/`만 바꾼 push는 Actions를 돌리지 않는다. push가 겹치면 이전 실행을 멈추고 마지막 커밋만 배포한다.
+- **준비된 뒤에만 트래픽을 받는다.** `/healthz`는 프로세스 생존을, `/readyz`는 스키마 초기화와 실제 DB 조회 성공까지 확인한다. 후기 90만 건은 서버 시작을 막지 않게 백그라운드에서 적재한다.
+- **`main`은 배포 전용이다.** 작업은 `develop`에 모으고, 배포할 때만 `main`에 병합한다.
+
+> 이 저장소는 대회 저장소(`pre-skala-hack2026/team22`)에서 옮겨 온 사본이라 ECR push 권한이 없다. 그래서 여기서는 배포 워크플로를 꺼 두었다.
 
 ---
 
