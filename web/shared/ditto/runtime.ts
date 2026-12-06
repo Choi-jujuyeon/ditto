@@ -69,7 +69,9 @@ export function useTitle(title: string, responsiveBelow = 0) {
   useEffect(() => {
     document.title = ui(title);
   }, [title, locale]);
-  useEffect(() => {
+  // 그리기 전에 맞춘다. useEffect 로 하면 원래 크기로 한 번 그린 뒤 화면 전체가 줄어들어,
+  // 1920x1080 이 아닌 창에서 처음 열 때마다 화면이 밀린다(Lighthouse 데스크톱 기본 창에서 CLS 0.49)
+  useLayoutEffect(() => {
     const resize = () => {
       if (window.innerWidth <= responsiveBelow) resetFit();
       else fit();
