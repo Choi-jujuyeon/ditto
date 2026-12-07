@@ -231,4 +231,4 @@
 
 > 코드와 개발 문서에는 개발 당시 이름인 Trend Twin이 남아 있다. 서비스 이름은 발표 직전에 Ditto로 정했다.
 >
-> 상품과 후기 데이터는 Kaggle의 "Sephora Products and Skincare Reviews"(v2)에서 왔다. 원 판매처의 약관 아래에서 재배포가 허용되는지 확인하지 못해 저장소를 비공개로 둔다.
+> 상품과 후기 데이터는 Kaggle의 [Sephora Products and Skincare Reviews](https://www.kaggle.com/datasets/nadyinky/sephora-products-and-skincare-reviews)(Nady Inky, v2)에서 왔고, 라이선스는 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)이다. 필요한 상품만 골랐고, 후기 908,209건은 원문 없이 별점 · 피부 타입 · 작성일 같은 메타데이터만 담았다.
